@@ -1,0 +1,4 @@
+lit/pdfs/
+lit/text/
+.DS_Store
+__pycache__/
