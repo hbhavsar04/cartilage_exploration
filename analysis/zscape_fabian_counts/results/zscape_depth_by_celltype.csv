@@ -1,0 +1,13 @@
+"timepoint","cell_type_sub","n_cells","median_umi","median_genes"
+48,"chondrocranium",263,437,309
+48,"jaw chondrocyte",288,322.5,244
+48,"mineralized tissue, bone",1,251,206
+48,"osteoblast",92,379,274.5
+72,"chondrocranium",490,407.5,294
+72,"jaw chondrocyte",1379,340,239
+72,"mineralized tissue, bone",1,252,214
+72,"osteoblast",186,363.5,262
+96,"chondrocranium",141,423,308
+96,"jaw chondrocyte",24,347.5,265.5
+96,"mineralized tissue, bone",13,437,336
+96,"osteoblast",1,691,472

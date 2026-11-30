@@ -24,6 +24,26 @@ Next, I want to get a sense for the state of the literature to decide how this p
 ### Single cell exploration
 Basic question: how many chondrocytes are there in the zscape and Fabian (sox10+ sorted cells)?
 #### Implementation
+Scripts in `analysis/zscape_fabian_counts/` (run from the repo root, in order); outputs in `results/`.
+* `01_zscape_counts.R`: counts from the zscape `cell_type_sub` labels (cartilage = jaw chondrocyte + chondrocranium; osteoblast = osteoblast + mineralized tissue, bone), plus a per-cell marker gate as a check, plus depth per cell type.
+* `02_fabian_counts.R`: the Fabian objects have no labels, so clusters were called cartilage or osteoblast by hand from marker detection (the calls and reasons are in the script header).
+* `03_summary_figure.R`: `results/cartilage_vs_osteoblast_counts.pdf`
+
+Result (cartilage vs osteoblast):
+
+| dataset | stage | cartilage | osteoblast |
+|---|---|---|---|
+| zscape | 48 hpf | 551 | 93 |
+| zscape | 72 hpf | 1869 | 187 |
+| zscape | 96 hpf | 165 | 14 |
+| Fabian scRNA | 3 dpf | 865 | 0 (no OB cluster) |
+| Fabian scRNA | 5 dpf | 951 | 242 |
+| Fabian snATAC | 3 dpf | 843 | 508 |
+| Fabian snATAC | 5 dpf | 181 | 405 |
+
+* Cartilage cells outnumber osteoblasts about 10x in zscape at 72 hpf and about 4x in Fabian scRNA-seq at 5 dpf. snATAC-seq is the exception at 5 dpf.
+* Depth per cell is not better for cartilage in zscape (median ~340-410 UMI, similar to osteoblasts at ~360). The gain there is in cell number, not depth. Fabian cells are ~10x deeper (median ~3,200-3,700 UMI).
+* zscape 96 hpf has few cells overall (11.7k), so 72 hpf is the useful stage there.
 
 ### literature search
 

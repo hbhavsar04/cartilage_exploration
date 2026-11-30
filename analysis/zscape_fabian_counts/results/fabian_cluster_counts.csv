@@ -1,0 +1,5 @@
+"stage","modality","cartilage","osteoblast","total","cart_to_ob_ratio"
+"3dpf","scRNA-seq",865,0,6314,NA
+"3dpf","snATAC-seq",843,508,6695,1.7
+"5dpf","scRNA-seq",951,242,9742,3.9
+"5dpf","snATAC-seq",181,405,3435,0.4

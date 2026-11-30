@@ -1,0 +1,74 @@
+"timepoint","ann_group","cell_type_sub","n_cells"
+18,"cartilage","chondrocranium",3
+18,"cartilage","jaw chondrocyte",3
+18,"mixed (contains cartilage)","head mesenchyme/PA cartilage",419
+18,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",20
+18,"osteoblast","mineralized tissue, bone",1
+20,"mixed (contains cartilage)","head mesenchyme/PA cartilage",438
+22,"mixed (contains cartilage)","head mesenchyme/PA cartilage",1311
+22,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",1
+24,"cartilage","chondrocranium",1
+24,"cartilage","jaw chondrocyte",3
+24,"mixed (contains cartilage)","head mesenchyme/PA cartilage",1633
+24,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",31
+24,"osteoblast","osteoblast",1
+26,"mixed (contains cartilage)","head mesenchyme/PA cartilage",643
+26,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",4
+28,"mixed (contains cartilage)","head mesenchyme/PA cartilage",341
+28,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",4
+30,"mixed (contains cartilage)","head mesenchyme/PA cartilage",485
+30,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",42
+32,"mixed (contains cartilage)","head mesenchyme/PA cartilage",254
+32,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",25
+34,"mixed (contains cartilage)","head mesenchyme/PA cartilage",199
+34,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",20
+36,"cartilage","chondrocranium",7
+36,"cartilage","jaw chondrocyte",6
+36,"mixed (contains cartilage)","head mesenchyme/PA cartilage",1555
+36,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",570
+38,"cartilage","chondrocranium",3
+38,"mixed (contains cartilage)","head mesenchyme/PA cartilage",165
+38,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",61
+40,"cartilage","chondrocranium",8
+40,"cartilage","jaw chondrocyte",11
+40,"mixed (contains cartilage)","head mesenchyme/PA cartilage",204
+40,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",233
+40,"osteoblast","osteoblast",5
+42,"cartilage","chondrocranium",14
+42,"cartilage","jaw chondrocyte",18
+42,"mixed (contains cartilage)","head mesenchyme/PA cartilage",213
+42,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",317
+42,"osteoblast","osteoblast",8
+44,"cartilage","chondrocranium",24
+44,"cartilage","jaw chondrocyte",28
+44,"mixed (contains cartilage)","head mesenchyme/PA cartilage",228
+44,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",344
+44,"osteoblast","osteoblast",16
+46,"cartilage","chondrocranium",45
+46,"cartilage","jaw chondrocyte",83
+46,"mixed (contains cartilage)","head mesenchyme/PA cartilage",250
+46,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",613
+46,"osteoblast","osteoblast",25
+48,"cartilage","chondrocranium",263
+48,"cartilage","jaw chondrocyte",288
+48,"mixed (contains cartilage)","head mesenchyme/PA cartilage",1125
+48,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",2124
+48,"osteoblast","mineralized tissue, bone",1
+48,"osteoblast","osteoblast",92
+72,"cartilage","chondrocranium",490
+72,"cartilage","jaw chondrocyte",1379
+72,"mixed (contains cartilage)","head mesenchyme/PA cartilage",232
+72,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",2814
+72,"osteoblast","mineralized tissue, bone",1
+72,"osteoblast","osteoblast",186
+96,"cartilage","chondrocranium",141
+96,"cartilage","jaw chondrocyte",24
+96,"mixed (contains cartilage)","head mesenchyme/PA cartilage",18
+96,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",329
+96,"osteoblast","mineralized tissue, bone",13
+96,"osteoblast","osteoblast",1
+NA,"cartilage","chondrocranium",35
+NA,"cartilage","jaw chondrocyte",20
+NA,"mixed (contains cartilage)","head mesenchyme/PA cartilage",810
+NA,"mixed (contains cartilage)","pharyngeal arch (contains muscle, early cartilage)",330
+NA,"osteoblast","mineralized tissue, bone",1

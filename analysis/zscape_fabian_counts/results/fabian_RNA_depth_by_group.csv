@@ -1,0 +1,6 @@
+"stage","group","n_cells","median_umi","median_genes"
+"3dpf","cartilage",865,3666,988
+"3dpf","other",5449,3359,962
+"5dpf","cartilage",951,3243,783
+"5dpf","osteoblast",242,2926.5,722.5
+"5dpf","other",8549,2801,709
