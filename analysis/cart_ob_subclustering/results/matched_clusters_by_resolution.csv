@@ -1,0 +1,2001 @@
+"dataset","group","rep","resolution","n_clusters","n_supported"
+"zscape 72 hpf","cartilage",1,0.1,2,2
+"zscape 72 hpf","cartilage",1,0.2,2,2
+"zscape 72 hpf","cartilage",1,0.3,2,2
+"zscape 72 hpf","cartilage",1,0.5,2,2
+"zscape 72 hpf","cartilage",1,0.8,2,2
+"zscape 72 hpf","cartilage",1,1,3,3
+"zscape 72 hpf","cartilage",1,1.5,5,4
+"zscape 72 hpf","cartilage",1,2,3,3
+"zscape 72 hpf","cartilage",2,0.1,1,1
+"zscape 72 hpf","cartilage",2,0.2,2,2
+"zscape 72 hpf","cartilage",2,0.3,2,2
+"zscape 72 hpf","cartilage",2,0.5,2,2
+"zscape 72 hpf","cartilage",2,0.8,3,3
+"zscape 72 hpf","cartilage",2,1,3,2
+"zscape 72 hpf","cartilage",2,1.5,4,3
+"zscape 72 hpf","cartilage",2,2,3,3
+"zscape 72 hpf","cartilage",3,0.1,2,2
+"zscape 72 hpf","cartilage",3,0.2,2,2
+"zscape 72 hpf","cartilage",3,0.3,2,2
+"zscape 72 hpf","cartilage",3,0.5,2,2
+"zscape 72 hpf","cartilage",3,0.8,2,2
+"zscape 72 hpf","cartilage",3,1,3,3
+"zscape 72 hpf","cartilage",3,1.5,6,5
+"zscape 72 hpf","cartilage",3,2,3,3
+"zscape 72 hpf","cartilage",4,0.1,1,1
+"zscape 72 hpf","cartilage",4,0.2,2,2
+"zscape 72 hpf","cartilage",4,0.3,2,2
+"zscape 72 hpf","cartilage",4,0.5,3,3
+"zscape 72 hpf","cartilage",4,0.8,3,3
+"zscape 72 hpf","cartilage",4,1,3,3
+"zscape 72 hpf","cartilage",4,1.5,5,4
+"zscape 72 hpf","cartilage",4,2,5,4
+"zscape 72 hpf","cartilage",5,0.1,1,1
+"zscape 72 hpf","cartilage",5,0.2,2,2
+"zscape 72 hpf","cartilage",5,0.3,2,2
+"zscape 72 hpf","cartilage",5,0.5,3,3
+"zscape 72 hpf","cartilage",5,0.8,3,3
+"zscape 72 hpf","cartilage",5,1,3,3
+"zscape 72 hpf","cartilage",5,1.5,4,3
+"zscape 72 hpf","cartilage",5,2,5,3
+"zscape 72 hpf","cartilage",6,0.1,1,1
+"zscape 72 hpf","cartilage",6,0.2,1,1
+"zscape 72 hpf","cartilage",6,0.3,2,2
+"zscape 72 hpf","cartilage",6,0.5,2,2
+"zscape 72 hpf","cartilage",6,0.8,3,3
+"zscape 72 hpf","cartilage",6,1,3,3
+"zscape 72 hpf","cartilage",6,1.5,5,4
+"zscape 72 hpf","cartilage",6,2,4,3
+"zscape 72 hpf","cartilage",7,0.1,1,1
+"zscape 72 hpf","cartilage",7,0.2,2,2
+"zscape 72 hpf","cartilage",7,0.3,2,2
+"zscape 72 hpf","cartilage",7,0.5,2,2
+"zscape 72 hpf","cartilage",7,0.8,3,3
+"zscape 72 hpf","cartilage",7,1,3,2
+"zscape 72 hpf","cartilage",7,1.5,5,4
+"zscape 72 hpf","cartilage",7,2,4,3
+"zscape 72 hpf","cartilage",8,0.1,1,1
+"zscape 72 hpf","cartilage",8,0.2,1,1
+"zscape 72 hpf","cartilage",8,0.3,2,2
+"zscape 72 hpf","cartilage",8,0.5,2,2
+"zscape 72 hpf","cartilage",8,0.8,3,3
+"zscape 72 hpf","cartilage",8,1,3,3
+"zscape 72 hpf","cartilage",8,1.5,5,3
+"zscape 72 hpf","cartilage",8,2,3,3
+"zscape 72 hpf","cartilage",9,0.1,1,1
+"zscape 72 hpf","cartilage",9,0.2,1,1
+"zscape 72 hpf","cartilage",9,0.3,1,1
+"zscape 72 hpf","cartilage",9,0.5,3,3
+"zscape 72 hpf","cartilage",9,0.8,3,3
+"zscape 72 hpf","cartilage",9,1,3,3
+"zscape 72 hpf","cartilage",9,1.5,6,4
+"zscape 72 hpf","cartilage",9,2,4,3
+"zscape 72 hpf","cartilage",10,0.1,1,1
+"zscape 72 hpf","cartilage",10,0.2,2,2
+"zscape 72 hpf","cartilage",10,0.3,2,2
+"zscape 72 hpf","cartilage",10,0.5,2,2
+"zscape 72 hpf","cartilage",10,0.8,3,3
+"zscape 72 hpf","cartilage",10,1,3,3
+"zscape 72 hpf","cartilage",10,1.5,6,3
+"zscape 72 hpf","cartilage",10,2,5,3
+"zscape 72 hpf","cartilage",11,0.1,2,2
+"zscape 72 hpf","cartilage",11,0.2,2,2
+"zscape 72 hpf","cartilage",11,0.3,2,2
+"zscape 72 hpf","cartilage",11,0.5,2,2
+"zscape 72 hpf","cartilage",11,0.8,2,2
+"zscape 72 hpf","cartilage",11,1,3,2
+"zscape 72 hpf","cartilage",11,1.5,6,3
+"zscape 72 hpf","cartilage",11,2,5,3
+"zscape 72 hpf","cartilage",12,0.1,1,1
+"zscape 72 hpf","cartilage",12,0.2,2,2
+"zscape 72 hpf","cartilage",12,0.3,2,2
+"zscape 72 hpf","cartilage",12,0.5,2,2
+"zscape 72 hpf","cartilage",12,0.8,3,3
+"zscape 72 hpf","cartilage",12,1,3,3
+"zscape 72 hpf","cartilage",12,1.5,5,3
+"zscape 72 hpf","cartilage",12,2,4,3
+"zscape 72 hpf","cartilage",13,0.1,1,1
+"zscape 72 hpf","cartilage",13,0.2,1,1
+"zscape 72 hpf","cartilage",13,0.3,2,2
+"zscape 72 hpf","cartilage",13,0.5,2,2
+"zscape 72 hpf","cartilage",13,0.8,3,3
+"zscape 72 hpf","cartilage",13,1,3,3
+"zscape 72 hpf","cartilage",13,1.5,6,3
+"zscape 72 hpf","cartilage",13,2,5,3
+"zscape 72 hpf","cartilage",14,0.1,1,1
+"zscape 72 hpf","cartilage",14,0.2,1,1
+"zscape 72 hpf","cartilage",14,0.3,2,2
+"zscape 72 hpf","cartilage",14,0.5,2,2
+"zscape 72 hpf","cartilage",14,0.8,3,3
+"zscape 72 hpf","cartilage",14,1,3,3
+"zscape 72 hpf","cartilage",14,1.5,5,3
+"zscape 72 hpf","cartilage",14,2,4,3
+"zscape 72 hpf","cartilage",15,0.1,2,2
+"zscape 72 hpf","cartilage",15,0.2,2,2
+"zscape 72 hpf","cartilage",15,0.3,2,2
+"zscape 72 hpf","cartilage",15,0.5,2,2
+"zscape 72 hpf","cartilage",15,0.8,3,3
+"zscape 72 hpf","cartilage",15,1,3,3
+"zscape 72 hpf","cartilage",15,1.5,6,4
+"zscape 72 hpf","cartilage",15,2,4,4
+"zscape 72 hpf","cartilage",16,0.1,1,1
+"zscape 72 hpf","cartilage",16,0.2,2,2
+"zscape 72 hpf","cartilage",16,0.3,2,2
+"zscape 72 hpf","cartilage",16,0.5,2,2
+"zscape 72 hpf","cartilage",16,0.8,2,2
+"zscape 72 hpf","cartilage",16,1,3,3
+"zscape 72 hpf","cartilage",16,1.5,5,3
+"zscape 72 hpf","cartilage",16,2,4,3
+"zscape 72 hpf","cartilage",17,0.1,1,1
+"zscape 72 hpf","cartilage",17,0.2,2,2
+"zscape 72 hpf","cartilage",17,0.3,2,2
+"zscape 72 hpf","cartilage",17,0.5,2,2
+"zscape 72 hpf","cartilage",17,0.8,3,3
+"zscape 72 hpf","cartilage",17,1,3,3
+"zscape 72 hpf","cartilage",17,1.5,5,3
+"zscape 72 hpf","cartilage",17,2,4,3
+"zscape 72 hpf","cartilage",18,0.1,2,2
+"zscape 72 hpf","cartilage",18,0.2,2,2
+"zscape 72 hpf","cartilage",18,0.3,2,2
+"zscape 72 hpf","cartilage",18,0.5,3,3
+"zscape 72 hpf","cartilage",18,0.8,3,3
+"zscape 72 hpf","cartilage",18,1,3,3
+"zscape 72 hpf","cartilage",18,1.5,4,3
+"zscape 72 hpf","cartilage",18,2,4,3
+"zscape 72 hpf","cartilage",19,0.1,1,1
+"zscape 72 hpf","cartilage",19,0.2,1,1
+"zscape 72 hpf","cartilage",19,0.3,2,2
+"zscape 72 hpf","cartilage",19,0.5,2,2
+"zscape 72 hpf","cartilage",19,0.8,3,3
+"zscape 72 hpf","cartilage",19,1,3,3
+"zscape 72 hpf","cartilage",19,1.5,4,3
+"zscape 72 hpf","cartilage",19,2,4,3
+"zscape 72 hpf","cartilage",20,0.1,1,1
+"zscape 72 hpf","cartilage",20,0.2,1,1
+"zscape 72 hpf","cartilage",20,0.3,2,2
+"zscape 72 hpf","cartilage",20,0.5,2,2
+"zscape 72 hpf","cartilage",20,0.8,3,3
+"zscape 72 hpf","cartilage",20,1,4,3
+"zscape 72 hpf","cartilage",20,1.5,4,3
+"zscape 72 hpf","cartilage",20,2,5,3
+"zscape 72 hpf","cartilage",21,0.1,1,1
+"zscape 72 hpf","cartilage",21,0.2,1,1
+"zscape 72 hpf","cartilage",21,0.3,1,1
+"zscape 72 hpf","cartilage",21,0.5,3,3
+"zscape 72 hpf","cartilage",21,0.8,3,3
+"zscape 72 hpf","cartilage",21,1,3,3
+"zscape 72 hpf","cartilage",21,1.5,6,4
+"zscape 72 hpf","cartilage",21,2,6,4
+"zscape 72 hpf","cartilage",22,0.1,1,1
+"zscape 72 hpf","cartilage",22,0.2,2,2
+"zscape 72 hpf","cartilage",22,0.3,2,2
+"zscape 72 hpf","cartilage",22,0.5,2,2
+"zscape 72 hpf","cartilage",22,0.8,2,2
+"zscape 72 hpf","cartilage",22,1,3,2
+"zscape 72 hpf","cartilage",22,1.5,6,5
+"zscape 72 hpf","cartilage",22,2,4,3
+"zscape 72 hpf","cartilage",23,0.1,1,1
+"zscape 72 hpf","cartilage",23,0.2,2,2
+"zscape 72 hpf","cartilage",23,0.3,2,2
+"zscape 72 hpf","cartilage",23,0.5,2,2
+"zscape 72 hpf","cartilage",23,0.8,2,2
+"zscape 72 hpf","cartilage",23,1,3,3
+"zscape 72 hpf","cartilage",23,1.5,5,3
+"zscape 72 hpf","cartilage",23,2,5,3
+"zscape 72 hpf","cartilage",24,0.1,2,2
+"zscape 72 hpf","cartilage",24,0.2,2,2
+"zscape 72 hpf","cartilage",24,0.3,2,2
+"zscape 72 hpf","cartilage",24,0.5,2,2
+"zscape 72 hpf","cartilage",24,0.8,3,3
+"zscape 72 hpf","cartilage",24,1,3,3
+"zscape 72 hpf","cartilage",24,1.5,6,3
+"zscape 72 hpf","cartilage",24,2,4,3
+"zscape 72 hpf","cartilage",25,0.1,1,1
+"zscape 72 hpf","cartilage",25,0.2,2,2
+"zscape 72 hpf","cartilage",25,0.3,2,2
+"zscape 72 hpf","cartilage",25,0.5,2,2
+"zscape 72 hpf","cartilage",25,0.8,2,2
+"zscape 72 hpf","cartilage",25,1,3,2
+"zscape 72 hpf","cartilage",25,1.5,5,3
+"zscape 72 hpf","cartilage",25,2,5,3
+"zscape 72 hpf","cartilage",26,0.1,1,1
+"zscape 72 hpf","cartilage",26,0.2,2,2
+"zscape 72 hpf","cartilage",26,0.3,2,2
+"zscape 72 hpf","cartilage",26,0.5,3,3
+"zscape 72 hpf","cartilage",26,0.8,3,3
+"zscape 72 hpf","cartilage",26,1,3,3
+"zscape 72 hpf","cartilage",26,1.5,5,3
+"zscape 72 hpf","cartilage",26,2,5,3
+"zscape 72 hpf","cartilage",27,0.1,1,1
+"zscape 72 hpf","cartilage",27,0.2,2,2
+"zscape 72 hpf","cartilage",27,0.3,2,2
+"zscape 72 hpf","cartilage",27,0.5,2,2
+"zscape 72 hpf","cartilage",27,0.8,3,3
+"zscape 72 hpf","cartilage",27,1,3,3
+"zscape 72 hpf","cartilage",27,1.5,6,3
+"zscape 72 hpf","cartilage",27,2,5,3
+"zscape 72 hpf","cartilage",28,0.1,1,1
+"zscape 72 hpf","cartilage",28,0.2,2,2
+"zscape 72 hpf","cartilage",28,0.3,2,2
+"zscape 72 hpf","cartilage",28,0.5,2,2
+"zscape 72 hpf","cartilage",28,0.8,3,3
+"zscape 72 hpf","cartilage",28,1,3,3
+"zscape 72 hpf","cartilage",28,1.5,5,3
+"zscape 72 hpf","cartilage",28,2,4,3
+"zscape 72 hpf","cartilage",29,0.1,1,1
+"zscape 72 hpf","cartilage",29,0.2,2,2
+"zscape 72 hpf","cartilage",29,0.3,2,2
+"zscape 72 hpf","cartilage",29,0.5,3,3
+"zscape 72 hpf","cartilage",29,0.8,3,3
+"zscape 72 hpf","cartilage",29,1,3,3
+"zscape 72 hpf","cartilage",29,1.5,6,3
+"zscape 72 hpf","cartilage",29,2,4,3
+"zscape 72 hpf","cartilage",30,0.1,1,1
+"zscape 72 hpf","cartilage",30,0.2,2,2
+"zscape 72 hpf","cartilage",30,0.3,2,2
+"zscape 72 hpf","cartilage",30,0.5,2,2
+"zscape 72 hpf","cartilage",30,0.8,3,3
+"zscape 72 hpf","cartilage",30,1,3,3
+"zscape 72 hpf","cartilage",30,1.5,6,4
+"zscape 72 hpf","cartilage",30,2,5,4
+"zscape 72 hpf","cartilage",31,0.1,1,1
+"zscape 72 hpf","cartilage",31,0.2,2,2
+"zscape 72 hpf","cartilage",31,0.3,2,2
+"zscape 72 hpf","cartilage",31,0.5,2,2
+"zscape 72 hpf","cartilage",31,0.8,3,3
+"zscape 72 hpf","cartilage",31,1,3,3
+"zscape 72 hpf","cartilage",31,1.5,5,3
+"zscape 72 hpf","cartilage",31,2,5,4
+"zscape 72 hpf","cartilage",32,0.1,1,1
+"zscape 72 hpf","cartilage",32,0.2,2,2
+"zscape 72 hpf","cartilage",32,0.3,2,2
+"zscape 72 hpf","cartilage",32,0.5,2,2
+"zscape 72 hpf","cartilage",32,0.8,3,3
+"zscape 72 hpf","cartilage",32,1,3,3
+"zscape 72 hpf","cartilage",32,1.5,6,5
+"zscape 72 hpf","cartilage",32,2,5,4
+"zscape 72 hpf","cartilage",33,0.1,1,1
+"zscape 72 hpf","cartilage",33,0.2,2,2
+"zscape 72 hpf","cartilage",33,0.3,2,2
+"zscape 72 hpf","cartilage",33,0.5,2,2
+"zscape 72 hpf","cartilage",33,0.8,3,3
+"zscape 72 hpf","cartilage",33,1,3,3
+"zscape 72 hpf","cartilage",33,1.5,5,3
+"zscape 72 hpf","cartilage",33,2,4,3
+"zscape 72 hpf","cartilage",34,0.1,1,1
+"zscape 72 hpf","cartilage",34,0.2,2,2
+"zscape 72 hpf","cartilage",34,0.3,2,2
+"zscape 72 hpf","cartilage",34,0.5,2,2
+"zscape 72 hpf","cartilage",34,0.8,3,3
+"zscape 72 hpf","cartilage",34,1,3,3
+"zscape 72 hpf","cartilage",34,1.5,5,3
+"zscape 72 hpf","cartilage",34,2,4,3
+"zscape 72 hpf","cartilage",35,0.1,1,1
+"zscape 72 hpf","cartilage",35,0.2,1,1
+"zscape 72 hpf","cartilage",35,0.3,1,1
+"zscape 72 hpf","cartilage",35,0.5,2,2
+"zscape 72 hpf","cartilage",35,0.8,3,3
+"zscape 72 hpf","cartilage",35,1,4,3
+"zscape 72 hpf","cartilage",35,1.5,8,4
+"zscape 72 hpf","cartilage",35,2,5,3
+"zscape 72 hpf","cartilage",36,0.1,2,2
+"zscape 72 hpf","cartilage",36,0.2,2,2
+"zscape 72 hpf","cartilage",36,0.3,2,2
+"zscape 72 hpf","cartilage",36,0.5,3,3
+"zscape 72 hpf","cartilage",36,0.8,3,3
+"zscape 72 hpf","cartilage",36,1,3,3
+"zscape 72 hpf","cartilage",36,1.5,6,4
+"zscape 72 hpf","cartilage",36,2,4,3
+"zscape 72 hpf","cartilage",37,0.1,1,1
+"zscape 72 hpf","cartilage",37,0.2,2,2
+"zscape 72 hpf","cartilage",37,0.3,2,2
+"zscape 72 hpf","cartilage",37,0.5,2,2
+"zscape 72 hpf","cartilage",37,0.8,3,3
+"zscape 72 hpf","cartilage",37,1,3,3
+"zscape 72 hpf","cartilage",37,1.5,6,3
+"zscape 72 hpf","cartilage",37,2,4,3
+"zscape 72 hpf","cartilage",38,0.1,2,2
+"zscape 72 hpf","cartilage",38,0.2,2,2
+"zscape 72 hpf","cartilage",38,0.3,2,2
+"zscape 72 hpf","cartilage",38,0.5,2,2
+"zscape 72 hpf","cartilage",38,0.8,3,3
+"zscape 72 hpf","cartilage",38,1,3,3
+"zscape 72 hpf","cartilage",38,1.5,6,4
+"zscape 72 hpf","cartilage",38,2,4,3
+"zscape 72 hpf","cartilage",39,0.1,1,1
+"zscape 72 hpf","cartilage",39,0.2,2,2
+"zscape 72 hpf","cartilage",39,0.3,2,2
+"zscape 72 hpf","cartilage",39,0.5,2,2
+"zscape 72 hpf","cartilage",39,0.8,3,3
+"zscape 72 hpf","cartilage",39,1,3,3
+"zscape 72 hpf","cartilage",39,1.5,7,5
+"zscape 72 hpf","cartilage",39,2,4,4
+"zscape 72 hpf","cartilage",40,0.1,1,1
+"zscape 72 hpf","cartilage",40,0.2,1,1
+"zscape 72 hpf","cartilage",40,0.3,2,2
+"zscape 72 hpf","cartilage",40,0.5,3,3
+"zscape 72 hpf","cartilage",40,0.8,3,3
+"zscape 72 hpf","cartilage",40,1,3,3
+"zscape 72 hpf","cartilage",40,1.5,6,4
+"zscape 72 hpf","cartilage",40,2,4,3
+"zscape 72 hpf","cartilage",41,0.1,1,1
+"zscape 72 hpf","cartilage",41,0.2,1,1
+"zscape 72 hpf","cartilage",41,0.3,2,2
+"zscape 72 hpf","cartilage",41,0.5,2,2
+"zscape 72 hpf","cartilage",41,0.8,3,3
+"zscape 72 hpf","cartilage",41,1,3,3
+"zscape 72 hpf","cartilage",41,1.5,5,4
+"zscape 72 hpf","cartilage",41,2,5,4
+"zscape 72 hpf","cartilage",42,0.1,1,1
+"zscape 72 hpf","cartilage",42,0.2,2,2
+"zscape 72 hpf","cartilage",42,0.3,2,2
+"zscape 72 hpf","cartilage",42,0.5,2,2
+"zscape 72 hpf","cartilage",42,0.8,3,3
+"zscape 72 hpf","cartilage",42,1,3,3
+"zscape 72 hpf","cartilage",42,1.5,5,3
+"zscape 72 hpf","cartilage",42,2,4,3
+"zscape 72 hpf","cartilage",43,0.1,1,1
+"zscape 72 hpf","cartilage",43,0.2,2,2
+"zscape 72 hpf","cartilage",43,0.3,2,2
+"zscape 72 hpf","cartilage",43,0.5,2,2
+"zscape 72 hpf","cartilage",43,0.8,3,3
+"zscape 72 hpf","cartilage",43,1,3,3
+"zscape 72 hpf","cartilage",43,1.5,5,3
+"zscape 72 hpf","cartilage",43,2,4,3
+"zscape 72 hpf","cartilage",44,0.1,1,1
+"zscape 72 hpf","cartilage",44,0.2,2,2
+"zscape 72 hpf","cartilage",44,0.3,2,2
+"zscape 72 hpf","cartilage",44,0.5,2,2
+"zscape 72 hpf","cartilage",44,0.8,3,3
+"zscape 72 hpf","cartilage",44,1,3,3
+"zscape 72 hpf","cartilage",44,1.5,6,4
+"zscape 72 hpf","cartilage",44,2,4,3
+"zscape 72 hpf","cartilage",45,0.1,1,1
+"zscape 72 hpf","cartilage",45,0.2,2,2
+"zscape 72 hpf","cartilage",45,0.3,2,2
+"zscape 72 hpf","cartilage",45,0.5,3,3
+"zscape 72 hpf","cartilage",45,0.8,3,3
+"zscape 72 hpf","cartilage",45,1,3,3
+"zscape 72 hpf","cartilage",45,1.5,6,4
+"zscape 72 hpf","cartilage",45,2,5,3
+"zscape 72 hpf","cartilage",46,0.1,1,1
+"zscape 72 hpf","cartilage",46,0.2,2,2
+"zscape 72 hpf","cartilage",46,0.3,2,2
+"zscape 72 hpf","cartilage",46,0.5,3,3
+"zscape 72 hpf","cartilage",46,0.8,3,3
+"zscape 72 hpf","cartilage",46,1,3,3
+"zscape 72 hpf","cartilage",46,1.5,6,3
+"zscape 72 hpf","cartilage",46,2,4,3
+"zscape 72 hpf","cartilage",47,0.1,1,1
+"zscape 72 hpf","cartilage",47,0.2,2,2
+"zscape 72 hpf","cartilage",47,0.3,2,2
+"zscape 72 hpf","cartilage",47,0.5,3,3
+"zscape 72 hpf","cartilage",47,0.8,3,3
+"zscape 72 hpf","cartilage",47,1,3,3
+"zscape 72 hpf","cartilage",47,1.5,6,4
+"zscape 72 hpf","cartilage",47,2,4,3
+"zscape 72 hpf","cartilage",48,0.1,1,1
+"zscape 72 hpf","cartilage",48,0.2,2,2
+"zscape 72 hpf","cartilage",48,0.3,2,2
+"zscape 72 hpf","cartilage",48,0.5,2,2
+"zscape 72 hpf","cartilage",48,0.8,3,3
+"zscape 72 hpf","cartilage",48,1,3,3
+"zscape 72 hpf","cartilage",48,1.5,6,3
+"zscape 72 hpf","cartilage",48,2,4,3
+"zscape 72 hpf","cartilage",49,0.1,2,2
+"zscape 72 hpf","cartilage",49,0.2,2,2
+"zscape 72 hpf","cartilage",49,0.3,2,2
+"zscape 72 hpf","cartilage",49,0.5,2,2
+"zscape 72 hpf","cartilage",49,0.8,3,3
+"zscape 72 hpf","cartilage",49,1,3,2
+"zscape 72 hpf","cartilage",49,1.5,6,4
+"zscape 72 hpf","cartilage",49,2,4,3
+"zscape 72 hpf","cartilage",50,0.1,1,1
+"zscape 72 hpf","cartilage",50,0.2,2,2
+"zscape 72 hpf","cartilage",50,0.3,2,2
+"zscape 72 hpf","cartilage",50,0.5,2,2
+"zscape 72 hpf","cartilage",50,0.8,3,3
+"zscape 72 hpf","cartilage",50,1,3,3
+"zscape 72 hpf","cartilage",50,1.5,5,3
+"zscape 72 hpf","cartilage",50,2,4,3
+"zscape 72 hpf","cartilage (jaw only)",1,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",1,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",1,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",1,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",1,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",1,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",1,1.5,6,2
+"zscape 72 hpf","cartilage (jaw only)",1,2,6,2
+"zscape 72 hpf","cartilage (jaw only)",2,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",2,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",2,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",2,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",2,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",2,1,3,1
+"zscape 72 hpf","cartilage (jaw only)",2,1.5,7,4
+"zscape 72 hpf","cartilage (jaw only)",2,2,6,3
+"zscape 72 hpf","cartilage (jaw only)",3,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",3,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",3,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",3,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",3,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",3,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",3,1.5,5,2
+"zscape 72 hpf","cartilage (jaw only)",3,2,6,2
+"zscape 72 hpf","cartilage (jaw only)",4,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",4,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",4,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",4,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",4,0.8,2,1
+"zscape 72 hpf","cartilage (jaw only)",4,1,2,2
+"zscape 72 hpf","cartilage (jaw only)",4,1.5,6,2
+"zscape 72 hpf","cartilage (jaw only)",4,2,6,3
+"zscape 72 hpf","cartilage (jaw only)",5,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",5,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",5,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",5,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",5,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",5,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",5,1.5,6,2
+"zscape 72 hpf","cartilage (jaw only)",5,2,4,2
+"zscape 72 hpf","cartilage (jaw only)",6,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",6,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",6,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",6,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",6,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",6,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",6,1.5,6,3
+"zscape 72 hpf","cartilage (jaw only)",6,2,6,3
+"zscape 72 hpf","cartilage (jaw only)",7,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",7,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",7,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",7,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",7,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",7,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",7,1.5,7,2
+"zscape 72 hpf","cartilage (jaw only)",7,2,6,2
+"zscape 72 hpf","cartilage (jaw only)",8,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",8,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",8,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",8,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",8,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",8,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",8,1.5,7,3
+"zscape 72 hpf","cartilage (jaw only)",8,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",9,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",9,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",9,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",9,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",9,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",9,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",9,1.5,6,2
+"zscape 72 hpf","cartilage (jaw only)",9,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",10,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",10,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",10,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",10,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",10,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",10,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",10,1.5,6,2
+"zscape 72 hpf","cartilage (jaw only)",10,2,6,3
+"zscape 72 hpf","cartilage (jaw only)",11,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",11,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",11,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",11,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",11,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",11,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",11,1.5,8,4
+"zscape 72 hpf","cartilage (jaw only)",11,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",12,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",12,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",12,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",12,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",12,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",12,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",12,1.5,9,5
+"zscape 72 hpf","cartilage (jaw only)",12,2,6,2
+"zscape 72 hpf","cartilage (jaw only)",13,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",13,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",13,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",13,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",13,0.8,2,1
+"zscape 72 hpf","cartilage (jaw only)",13,1,2,1
+"zscape 72 hpf","cartilage (jaw only)",13,1.5,6,2
+"zscape 72 hpf","cartilage (jaw only)",13,2,4,2
+"zscape 72 hpf","cartilage (jaw only)",14,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",14,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",14,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",14,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",14,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",14,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",14,1.5,6,2
+"zscape 72 hpf","cartilage (jaw only)",14,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",15,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",15,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",15,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",15,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",15,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",15,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",15,1.5,7,2
+"zscape 72 hpf","cartilage (jaw only)",15,2,6,2
+"zscape 72 hpf","cartilage (jaw only)",16,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",16,0.2,2,2
+"zscape 72 hpf","cartilage (jaw only)",16,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",16,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",16,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",16,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",16,1.5,8,4
+"zscape 72 hpf","cartilage (jaw only)",16,2,5,3
+"zscape 72 hpf","cartilage (jaw only)",17,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",17,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",17,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",17,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",17,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",17,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",17,1.5,7,2
+"zscape 72 hpf","cartilage (jaw only)",17,2,6,2
+"zscape 72 hpf","cartilage (jaw only)",18,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",18,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",18,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",18,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",18,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",18,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",18,1.5,6,2
+"zscape 72 hpf","cartilage (jaw only)",18,2,7,2
+"zscape 72 hpf","cartilage (jaw only)",19,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",19,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",19,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",19,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",19,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",19,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",19,1.5,6,3
+"zscape 72 hpf","cartilage (jaw only)",19,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",20,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",20,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",20,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",20,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",20,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",20,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",20,1.5,7,2
+"zscape 72 hpf","cartilage (jaw only)",20,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",21,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",21,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",21,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",21,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",21,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",21,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",21,1.5,6,2
+"zscape 72 hpf","cartilage (jaw only)",21,2,6,2
+"zscape 72 hpf","cartilage (jaw only)",22,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",22,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",22,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",22,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",22,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",22,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",22,1.5,8,4
+"zscape 72 hpf","cartilage (jaw only)",22,2,3,2
+"zscape 72 hpf","cartilage (jaw only)",23,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",23,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",23,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",23,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",23,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",23,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",23,1.5,8,4
+"zscape 72 hpf","cartilage (jaw only)",23,2,5,3
+"zscape 72 hpf","cartilage (jaw only)",24,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",24,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",24,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",24,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",24,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",24,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",24,1.5,6,3
+"zscape 72 hpf","cartilage (jaw only)",24,2,6,3
+"zscape 72 hpf","cartilage (jaw only)",25,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",25,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",25,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",25,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",25,0.8,2,1
+"zscape 72 hpf","cartilage (jaw only)",25,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",25,1.5,6,2
+"zscape 72 hpf","cartilage (jaw only)",25,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",26,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",26,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",26,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",26,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",26,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",26,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",26,1.5,7,3
+"zscape 72 hpf","cartilage (jaw only)",26,2,3,2
+"zscape 72 hpf","cartilage (jaw only)",27,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",27,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",27,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",27,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",27,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",27,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",27,1.5,5,2
+"zscape 72 hpf","cartilage (jaw only)",27,2,3,2
+"zscape 72 hpf","cartilage (jaw only)",28,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",28,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",28,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",28,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",28,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",28,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",28,1.5,8,3
+"zscape 72 hpf","cartilage (jaw only)",28,2,6,2
+"zscape 72 hpf","cartilage (jaw only)",29,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",29,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",29,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",29,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",29,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",29,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",29,1.5,6,3
+"zscape 72 hpf","cartilage (jaw only)",29,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",30,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",30,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",30,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",30,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",30,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",30,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",30,1.5,7,4
+"zscape 72 hpf","cartilage (jaw only)",30,2,4,2
+"zscape 72 hpf","cartilage (jaw only)",31,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",31,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",31,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",31,0.5,1,1
+"zscape 72 hpf","cartilage (jaw only)",31,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",31,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",31,1.5,5,2
+"zscape 72 hpf","cartilage (jaw only)",31,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",32,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",32,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",32,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",32,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",32,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",32,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",32,1.5,6,4
+"zscape 72 hpf","cartilage (jaw only)",32,2,5,3
+"zscape 72 hpf","cartilage (jaw only)",33,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",33,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",33,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",33,0.5,1,1
+"zscape 72 hpf","cartilage (jaw only)",33,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",33,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",33,1.5,6,3
+"zscape 72 hpf","cartilage (jaw only)",33,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",34,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",34,0.2,2,2
+"zscape 72 hpf","cartilage (jaw only)",34,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",34,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",34,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",34,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",34,1.5,5,2
+"zscape 72 hpf","cartilage (jaw only)",34,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",35,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",35,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",35,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",35,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",35,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",35,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",35,1.5,7,3
+"zscape 72 hpf","cartilage (jaw only)",35,2,5,4
+"zscape 72 hpf","cartilage (jaw only)",36,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",36,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",36,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",36,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",36,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",36,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",36,1.5,7,3
+"zscape 72 hpf","cartilage (jaw only)",36,2,6,2
+"zscape 72 hpf","cartilage (jaw only)",37,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",37,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",37,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",37,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",37,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",37,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",37,1.5,7,3
+"zscape 72 hpf","cartilage (jaw only)",37,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",38,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",38,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",38,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",38,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",38,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",38,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",38,1.5,8,3
+"zscape 72 hpf","cartilage (jaw only)",38,2,5,3
+"zscape 72 hpf","cartilage (jaw only)",39,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",39,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",39,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",39,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",39,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",39,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",39,1.5,6,2
+"zscape 72 hpf","cartilage (jaw only)",39,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",40,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",40,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",40,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",40,0.5,1,1
+"zscape 72 hpf","cartilage (jaw only)",40,0.8,2,1
+"zscape 72 hpf","cartilage (jaw only)",40,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",40,1.5,6,3
+"zscape 72 hpf","cartilage (jaw only)",40,2,3,2
+"zscape 72 hpf","cartilage (jaw only)",41,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",41,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",41,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",41,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",41,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",41,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",41,1.5,7,2
+"zscape 72 hpf","cartilage (jaw only)",41,2,6,2
+"zscape 72 hpf","cartilage (jaw only)",42,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",42,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",42,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",42,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",42,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",42,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",42,1.5,8,3
+"zscape 72 hpf","cartilage (jaw only)",42,2,4,2
+"zscape 72 hpf","cartilage (jaw only)",43,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",43,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",43,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",43,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",43,0.8,2,1
+"zscape 72 hpf","cartilage (jaw only)",43,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",43,1.5,7,2
+"zscape 72 hpf","cartilage (jaw only)",43,2,6,3
+"zscape 72 hpf","cartilage (jaw only)",44,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",44,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",44,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",44,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",44,0.8,2,1
+"zscape 72 hpf","cartilage (jaw only)",44,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",44,1.5,7,2
+"zscape 72 hpf","cartilage (jaw only)",44,2,7,2
+"zscape 72 hpf","cartilage (jaw only)",45,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",45,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",45,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",45,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",45,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",45,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",45,1.5,7,3
+"zscape 72 hpf","cartilage (jaw only)",45,2,5,3
+"zscape 72 hpf","cartilage (jaw only)",46,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",46,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",46,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",46,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",46,0.8,2,1
+"zscape 72 hpf","cartilage (jaw only)",46,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",46,1.5,5,2
+"zscape 72 hpf","cartilage (jaw only)",46,2,5,2
+"zscape 72 hpf","cartilage (jaw only)",47,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",47,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",47,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",47,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",47,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",47,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",47,1.5,6,3
+"zscape 72 hpf","cartilage (jaw only)",47,2,6,2
+"zscape 72 hpf","cartilage (jaw only)",48,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",48,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",48,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",48,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",48,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",48,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",48,1.5,7,2
+"zscape 72 hpf","cartilage (jaw only)",48,2,4,2
+"zscape 72 hpf","cartilage (jaw only)",49,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",49,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",49,0.3,2,2
+"zscape 72 hpf","cartilage (jaw only)",49,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",49,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",49,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",49,1.5,8,4
+"zscape 72 hpf","cartilage (jaw only)",49,2,6,2
+"zscape 72 hpf","cartilage (jaw only)",50,0.1,1,1
+"zscape 72 hpf","cartilage (jaw only)",50,0.2,1,1
+"zscape 72 hpf","cartilage (jaw only)",50,0.3,1,1
+"zscape 72 hpf","cartilage (jaw only)",50,0.5,2,2
+"zscape 72 hpf","cartilage (jaw only)",50,0.8,2,2
+"zscape 72 hpf","cartilage (jaw only)",50,1,3,2
+"zscape 72 hpf","cartilage (jaw only)",50,1.5,7,3
+"zscape 72 hpf","cartilage (jaw only)",50,2,5,2
+"zscape 72 hpf","osteoblast",1,0.1,1,1
+"zscape 72 hpf","osteoblast",1,0.2,1,1
+"zscape 72 hpf","osteoblast",1,0.3,1,1
+"zscape 72 hpf","osteoblast",1,0.5,1,1
+"zscape 72 hpf","osteoblast",1,0.8,2,1
+"zscape 72 hpf","osteoblast",1,1,3,1
+"zscape 72 hpf","osteoblast",1,1.5,5,2
+"zscape 72 hpf","osteoblast",1,2,5,2
+"zscape 72 hpf","osteoblast",2,0.1,1,1
+"zscape 72 hpf","osteoblast",2,0.2,1,1
+"zscape 72 hpf","osteoblast",2,0.3,1,1
+"zscape 72 hpf","osteoblast",2,0.5,1,1
+"zscape 72 hpf","osteoblast",2,0.8,2,1
+"zscape 72 hpf","osteoblast",2,1,3,2
+"zscape 72 hpf","osteoblast",2,1.5,5,2
+"zscape 72 hpf","osteoblast",2,2,5,2
+"zscape 72 hpf","osteoblast",3,0.1,1,1
+"zscape 72 hpf","osteoblast",3,0.2,1,1
+"zscape 72 hpf","osteoblast",3,0.3,1,1
+"zscape 72 hpf","osteoblast",3,0.5,1,1
+"zscape 72 hpf","osteoblast",3,0.8,2,1
+"zscape 72 hpf","osteoblast",3,1,3,1
+"zscape 72 hpf","osteoblast",3,1.5,5,1
+"zscape 72 hpf","osteoblast",3,2,5,2
+"zscape 72 hpf","osteoblast",4,0.1,1,1
+"zscape 72 hpf","osteoblast",4,0.2,1,1
+"zscape 72 hpf","osteoblast",4,0.3,1,1
+"zscape 72 hpf","osteoblast",4,0.5,1,1
+"zscape 72 hpf","osteoblast",4,0.8,2,1
+"zscape 72 hpf","osteoblast",4,1,3,1
+"zscape 72 hpf","osteoblast",4,1.5,6,1
+"zscape 72 hpf","osteoblast",4,2,7,1
+"zscape 72 hpf","osteoblast",5,0.1,1,1
+"zscape 72 hpf","osteoblast",5,0.2,1,1
+"zscape 72 hpf","osteoblast",5,0.3,1,1
+"zscape 72 hpf","osteoblast",5,0.5,1,1
+"zscape 72 hpf","osteoblast",5,0.8,2,1
+"zscape 72 hpf","osteoblast",5,1,3,1
+"zscape 72 hpf","osteoblast",5,1.5,6,2
+"zscape 72 hpf","osteoblast",5,2,5,2
+"zscape 72 hpf","osteoblast",6,0.1,1,1
+"zscape 72 hpf","osteoblast",6,0.2,1,1
+"zscape 72 hpf","osteoblast",6,0.3,1,1
+"zscape 72 hpf","osteoblast",6,0.5,1,1
+"zscape 72 hpf","osteoblast",6,0.8,2,1
+"zscape 72 hpf","osteoblast",6,1,3,1
+"zscape 72 hpf","osteoblast",6,1.5,6,3
+"zscape 72 hpf","osteoblast",6,2,6,3
+"zscape 72 hpf","osteoblast",7,0.1,1,1
+"zscape 72 hpf","osteoblast",7,0.2,1,1
+"zscape 72 hpf","osteoblast",7,0.3,1,1
+"zscape 72 hpf","osteoblast",7,0.5,1,1
+"zscape 72 hpf","osteoblast",7,0.8,2,1
+"zscape 72 hpf","osteoblast",7,1,3,2
+"zscape 72 hpf","osteoblast",7,1.5,6,1
+"zscape 72 hpf","osteoblast",7,2,6,1
+"zscape 72 hpf","osteoblast",8,0.1,1,1
+"zscape 72 hpf","osteoblast",8,0.2,1,1
+"zscape 72 hpf","osteoblast",8,0.3,1,1
+"zscape 72 hpf","osteoblast",8,0.5,1,1
+"zscape 72 hpf","osteoblast",8,0.8,2,1
+"zscape 72 hpf","osteoblast",8,1,3,1
+"zscape 72 hpf","osteoblast",8,1.5,6,1
+"zscape 72 hpf","osteoblast",8,2,7,2
+"zscape 72 hpf","osteoblast",9,0.1,1,1
+"zscape 72 hpf","osteoblast",9,0.2,1,1
+"zscape 72 hpf","osteoblast",9,0.3,1,1
+"zscape 72 hpf","osteoblast",9,0.5,1,1
+"zscape 72 hpf","osteoblast",9,0.8,2,1
+"zscape 72 hpf","osteoblast",9,1,2,1
+"zscape 72 hpf","osteoblast",9,1.5,6,3
+"zscape 72 hpf","osteoblast",9,2,5,1
+"zscape 72 hpf","osteoblast",10,0.1,1,1
+"zscape 72 hpf","osteoblast",10,0.2,1,1
+"zscape 72 hpf","osteoblast",10,0.3,1,1
+"zscape 72 hpf","osteoblast",10,0.5,1,1
+"zscape 72 hpf","osteoblast",10,0.8,2,1
+"zscape 72 hpf","osteoblast",10,1,3,1
+"zscape 72 hpf","osteoblast",10,1.5,5,1
+"zscape 72 hpf","osteoblast",10,2,5,1
+"zscape 72 hpf","osteoblast",11,0.1,1,1
+"zscape 72 hpf","osteoblast",11,0.2,1,1
+"zscape 72 hpf","osteoblast",11,0.3,1,1
+"zscape 72 hpf","osteoblast",11,0.5,1,1
+"zscape 72 hpf","osteoblast",11,0.8,2,1
+"zscape 72 hpf","osteoblast",11,1,3,1
+"zscape 72 hpf","osteoblast",11,1.5,4,1
+"zscape 72 hpf","osteoblast",11,2,5,2
+"zscape 72 hpf","osteoblast",12,0.1,1,1
+"zscape 72 hpf","osteoblast",12,0.2,1,1
+"zscape 72 hpf","osteoblast",12,0.3,1,1
+"zscape 72 hpf","osteoblast",12,0.5,1,1
+"zscape 72 hpf","osteoblast",12,0.8,2,1
+"zscape 72 hpf","osteoblast",12,1,3,1
+"zscape 72 hpf","osteoblast",12,1.5,5,2
+"zscape 72 hpf","osteoblast",12,2,5,1
+"zscape 72 hpf","osteoblast",13,0.1,1,1
+"zscape 72 hpf","osteoblast",13,0.2,1,1
+"zscape 72 hpf","osteoblast",13,0.3,1,1
+"zscape 72 hpf","osteoblast",13,0.5,1,1
+"zscape 72 hpf","osteoblast",13,0.8,2,1
+"zscape 72 hpf","osteoblast",13,1,3,1
+"zscape 72 hpf","osteoblast",13,1.5,6,2
+"zscape 72 hpf","osteoblast",13,2,5,1
+"zscape 72 hpf","osteoblast",14,0.1,1,1
+"zscape 72 hpf","osteoblast",14,0.2,1,1
+"zscape 72 hpf","osteoblast",14,0.3,1,1
+"zscape 72 hpf","osteoblast",14,0.5,1,1
+"zscape 72 hpf","osteoblast",14,0.8,2,1
+"zscape 72 hpf","osteoblast",14,1,3,1
+"zscape 72 hpf","osteoblast",14,1.5,6,1
+"zscape 72 hpf","osteoblast",14,2,4,1
+"zscape 72 hpf","osteoblast",15,0.1,1,1
+"zscape 72 hpf","osteoblast",15,0.2,1,1
+"zscape 72 hpf","osteoblast",15,0.3,1,1
+"zscape 72 hpf","osteoblast",15,0.5,1,1
+"zscape 72 hpf","osteoblast",15,0.8,2,1
+"zscape 72 hpf","osteoblast",15,1,2,1
+"zscape 72 hpf","osteoblast",15,1.5,6,1
+"zscape 72 hpf","osteoblast",15,2,4,1
+"zscape 72 hpf","osteoblast",16,0.1,1,1
+"zscape 72 hpf","osteoblast",16,0.2,1,1
+"zscape 72 hpf","osteoblast",16,0.3,1,1
+"zscape 72 hpf","osteoblast",16,0.5,1,1
+"zscape 72 hpf","osteoblast",16,0.8,2,1
+"zscape 72 hpf","osteoblast",16,1,2,1
+"zscape 72 hpf","osteoblast",16,1.5,5,2
+"zscape 72 hpf","osteoblast",16,2,5,1
+"zscape 72 hpf","osteoblast",17,0.1,1,1
+"zscape 72 hpf","osteoblast",17,0.2,1,1
+"zscape 72 hpf","osteoblast",17,0.3,1,1
+"zscape 72 hpf","osteoblast",17,0.5,1,1
+"zscape 72 hpf","osteoblast",17,0.8,2,1
+"zscape 72 hpf","osteoblast",17,1,3,1
+"zscape 72 hpf","osteoblast",17,1.5,5,1
+"zscape 72 hpf","osteoblast",17,2,6,2
+"zscape 72 hpf","osteoblast",18,0.1,1,1
+"zscape 72 hpf","osteoblast",18,0.2,1,1
+"zscape 72 hpf","osteoblast",18,0.3,1,1
+"zscape 72 hpf","osteoblast",18,0.5,1,1
+"zscape 72 hpf","osteoblast",18,0.8,2,1
+"zscape 72 hpf","osteoblast",18,1,3,2
+"zscape 72 hpf","osteoblast",18,1.5,7,2
+"zscape 72 hpf","osteoblast",18,2,5,2
+"zscape 72 hpf","osteoblast",19,0.1,1,1
+"zscape 72 hpf","osteoblast",19,0.2,1,1
+"zscape 72 hpf","osteoblast",19,0.3,1,1
+"zscape 72 hpf","osteoblast",19,0.5,1,1
+"zscape 72 hpf","osteoblast",19,0.8,2,1
+"zscape 72 hpf","osteoblast",19,1,3,1
+"zscape 72 hpf","osteoblast",19,1.5,7,3
+"zscape 72 hpf","osteoblast",19,2,5,1
+"zscape 72 hpf","osteoblast",20,0.1,1,1
+"zscape 72 hpf","osteoblast",20,0.2,1,1
+"zscape 72 hpf","osteoblast",20,0.3,1,1
+"zscape 72 hpf","osteoblast",20,0.5,1,1
+"zscape 72 hpf","osteoblast",20,0.8,2,1
+"zscape 72 hpf","osteoblast",20,1,3,2
+"zscape 72 hpf","osteoblast",20,1.5,6,2
+"zscape 72 hpf","osteoblast",20,2,6,1
+"zscape 72 hpf","osteoblast",21,0.1,1,1
+"zscape 72 hpf","osteoblast",21,0.2,1,1
+"zscape 72 hpf","osteoblast",21,0.3,1,1
+"zscape 72 hpf","osteoblast",21,0.5,1,1
+"zscape 72 hpf","osteoblast",21,0.8,2,1
+"zscape 72 hpf","osteoblast",21,1,3,2
+"zscape 72 hpf","osteoblast",21,1.5,6,2
+"zscape 72 hpf","osteoblast",21,2,5,2
+"zscape 72 hpf","osteoblast",22,0.1,1,1
+"zscape 72 hpf","osteoblast",22,0.2,1,1
+"zscape 72 hpf","osteoblast",22,0.3,1,1
+"zscape 72 hpf","osteoblast",22,0.5,1,1
+"zscape 72 hpf","osteoblast",22,0.8,2,1
+"zscape 72 hpf","osteoblast",22,1,3,1
+"zscape 72 hpf","osteoblast",22,1.5,7,2
+"zscape 72 hpf","osteoblast",22,2,5,1
+"zscape 72 hpf","osteoblast",23,0.1,1,1
+"zscape 72 hpf","osteoblast",23,0.2,1,1
+"zscape 72 hpf","osteoblast",23,0.3,1,1
+"zscape 72 hpf","osteoblast",23,0.5,1,1
+"zscape 72 hpf","osteoblast",23,0.8,2,1
+"zscape 72 hpf","osteoblast",23,1,3,1
+"zscape 72 hpf","osteoblast",23,1.5,6,1
+"zscape 72 hpf","osteoblast",23,2,5,2
+"zscape 72 hpf","osteoblast",24,0.1,1,1
+"zscape 72 hpf","osteoblast",24,0.2,1,1
+"zscape 72 hpf","osteoblast",24,0.3,1,1
+"zscape 72 hpf","osteoblast",24,0.5,1,1
+"zscape 72 hpf","osteoblast",24,0.8,2,1
+"zscape 72 hpf","osteoblast",24,1,3,2
+"zscape 72 hpf","osteoblast",24,1.5,5,1
+"zscape 72 hpf","osteoblast",24,2,7,5
+"zscape 72 hpf","osteoblast",25,0.1,1,1
+"zscape 72 hpf","osteoblast",25,0.2,1,1
+"zscape 72 hpf","osteoblast",25,0.3,1,1
+"zscape 72 hpf","osteoblast",25,0.5,1,1
+"zscape 72 hpf","osteoblast",25,0.8,2,1
+"zscape 72 hpf","osteoblast",25,1,2,1
+"zscape 72 hpf","osteoblast",25,1.5,6,2
+"zscape 72 hpf","osteoblast",25,2,5,3
+"zscape 72 hpf","osteoblast",26,0.1,1,1
+"zscape 72 hpf","osteoblast",26,0.2,1,1
+"zscape 72 hpf","osteoblast",26,0.3,1,1
+"zscape 72 hpf","osteoblast",26,0.5,1,1
+"zscape 72 hpf","osteoblast",26,0.8,2,1
+"zscape 72 hpf","osteoblast",26,1,3,1
+"zscape 72 hpf","osteoblast",26,1.5,7,2
+"zscape 72 hpf","osteoblast",26,2,5,2
+"zscape 72 hpf","osteoblast",27,0.1,1,1
+"zscape 72 hpf","osteoblast",27,0.2,1,1
+"zscape 72 hpf","osteoblast",27,0.3,1,1
+"zscape 72 hpf","osteoblast",27,0.5,1,1
+"zscape 72 hpf","osteoblast",27,0.8,2,1
+"zscape 72 hpf","osteoblast",27,1,2,1
+"zscape 72 hpf","osteoblast",27,1.5,7,1
+"zscape 72 hpf","osteoblast",27,2,6,2
+"zscape 72 hpf","osteoblast",28,0.1,1,1
+"zscape 72 hpf","osteoblast",28,0.2,1,1
+"zscape 72 hpf","osteoblast",28,0.3,1,1
+"zscape 72 hpf","osteoblast",28,0.5,1,1
+"zscape 72 hpf","osteoblast",28,0.8,2,1
+"zscape 72 hpf","osteoblast",28,1,2,1
+"zscape 72 hpf","osteoblast",28,1.5,6,2
+"zscape 72 hpf","osteoblast",28,2,5,1
+"zscape 72 hpf","osteoblast",29,0.1,1,1
+"zscape 72 hpf","osteoblast",29,0.2,1,1
+"zscape 72 hpf","osteoblast",29,0.3,1,1
+"zscape 72 hpf","osteoblast",29,0.5,1,1
+"zscape 72 hpf","osteoblast",29,0.8,2,1
+"zscape 72 hpf","osteoblast",29,1,2,1
+"zscape 72 hpf","osteoblast",29,1.5,6,2
+"zscape 72 hpf","osteoblast",29,2,4,1
+"zscape 72 hpf","osteoblast",30,0.1,1,1
+"zscape 72 hpf","osteoblast",30,0.2,1,1
+"zscape 72 hpf","osteoblast",30,0.3,1,1
+"zscape 72 hpf","osteoblast",30,0.5,1,1
+"zscape 72 hpf","osteoblast",30,0.8,2,1
+"zscape 72 hpf","osteoblast",30,1,3,1
+"zscape 72 hpf","osteoblast",30,1.5,7,2
+"zscape 72 hpf","osteoblast",30,2,5,1
+"zscape 72 hpf","osteoblast",31,0.1,1,1
+"zscape 72 hpf","osteoblast",31,0.2,1,1
+"zscape 72 hpf","osteoblast",31,0.3,1,1
+"zscape 72 hpf","osteoblast",31,0.5,1,1
+"zscape 72 hpf","osteoblast",31,0.8,2,1
+"zscape 72 hpf","osteoblast",31,1,2,1
+"zscape 72 hpf","osteoblast",31,1.5,7,2
+"zscape 72 hpf","osteoblast",31,2,5,1
+"zscape 72 hpf","osteoblast",32,0.1,1,1
+"zscape 72 hpf","osteoblast",32,0.2,1,1
+"zscape 72 hpf","osteoblast",32,0.3,1,1
+"zscape 72 hpf","osteoblast",32,0.5,1,1
+"zscape 72 hpf","osteoblast",32,0.8,2,1
+"zscape 72 hpf","osteoblast",32,1,3,1
+"zscape 72 hpf","osteoblast",32,1.5,7,3
+"zscape 72 hpf","osteoblast",32,2,4,1
+"zscape 72 hpf","osteoblast",33,0.1,1,1
+"zscape 72 hpf","osteoblast",33,0.2,1,1
+"zscape 72 hpf","osteoblast",33,0.3,1,1
+"zscape 72 hpf","osteoblast",33,0.5,1,1
+"zscape 72 hpf","osteoblast",33,0.8,2,1
+"zscape 72 hpf","osteoblast",33,1,3,1
+"zscape 72 hpf","osteoblast",33,1.5,5,1
+"zscape 72 hpf","osteoblast",33,2,5,1
+"zscape 72 hpf","osteoblast",34,0.1,1,1
+"zscape 72 hpf","osteoblast",34,0.2,1,1
+"zscape 72 hpf","osteoblast",34,0.3,1,1
+"zscape 72 hpf","osteoblast",34,0.5,1,1
+"zscape 72 hpf","osteoblast",34,0.8,2,1
+"zscape 72 hpf","osteoblast",34,1,3,2
+"zscape 72 hpf","osteoblast",34,1.5,6,2
+"zscape 72 hpf","osteoblast",34,2,5,3
+"zscape 72 hpf","osteoblast",35,0.1,1,1
+"zscape 72 hpf","osteoblast",35,0.2,1,1
+"zscape 72 hpf","osteoblast",35,0.3,1,1
+"zscape 72 hpf","osteoblast",35,0.5,1,1
+"zscape 72 hpf","osteoblast",35,0.8,2,1
+"zscape 72 hpf","osteoblast",35,1,3,1
+"zscape 72 hpf","osteoblast",35,1.5,5,1
+"zscape 72 hpf","osteoblast",35,2,7,3
+"zscape 72 hpf","osteoblast",36,0.1,1,1
+"zscape 72 hpf","osteoblast",36,0.2,1,1
+"zscape 72 hpf","osteoblast",36,0.3,1,1
+"zscape 72 hpf","osteoblast",36,0.5,1,1
+"zscape 72 hpf","osteoblast",36,0.8,2,1
+"zscape 72 hpf","osteoblast",36,1,3,1
+"zscape 72 hpf","osteoblast",36,1.5,6,1
+"zscape 72 hpf","osteoblast",36,2,4,1
+"zscape 72 hpf","osteoblast",37,0.1,1,1
+"zscape 72 hpf","osteoblast",37,0.2,1,1
+"zscape 72 hpf","osteoblast",37,0.3,1,1
+"zscape 72 hpf","osteoblast",37,0.5,1,1
+"zscape 72 hpf","osteoblast",37,0.8,2,1
+"zscape 72 hpf","osteoblast",37,1,2,0
+"zscape 72 hpf","osteoblast",37,1.5,6,2
+"zscape 72 hpf","osteoblast",37,2,5,1
+"zscape 72 hpf","osteoblast",38,0.1,1,1
+"zscape 72 hpf","osteoblast",38,0.2,1,1
+"zscape 72 hpf","osteoblast",38,0.3,1,1
+"zscape 72 hpf","osteoblast",38,0.5,1,1
+"zscape 72 hpf","osteoblast",38,0.8,2,1
+"zscape 72 hpf","osteoblast",38,1,3,2
+"zscape 72 hpf","osteoblast",38,1.5,6,1
+"zscape 72 hpf","osteoblast",38,2,6,2
+"zscape 72 hpf","osteoblast",39,0.1,1,1
+"zscape 72 hpf","osteoblast",39,0.2,1,1
+"zscape 72 hpf","osteoblast",39,0.3,1,1
+"zscape 72 hpf","osteoblast",39,0.5,1,1
+"zscape 72 hpf","osteoblast",39,0.8,2,1
+"zscape 72 hpf","osteoblast",39,1,3,1
+"zscape 72 hpf","osteoblast",39,1.5,6,2
+"zscape 72 hpf","osteoblast",39,2,7,4
+"zscape 72 hpf","osteoblast",40,0.1,1,1
+"zscape 72 hpf","osteoblast",40,0.2,1,1
+"zscape 72 hpf","osteoblast",40,0.3,1,1
+"zscape 72 hpf","osteoblast",40,0.5,1,1
+"zscape 72 hpf","osteoblast",40,0.8,2,1
+"zscape 72 hpf","osteoblast",40,1,3,1
+"zscape 72 hpf","osteoblast",40,1.5,5,1
+"zscape 72 hpf","osteoblast",40,2,5,1
+"zscape 72 hpf","osteoblast",41,0.1,1,1
+"zscape 72 hpf","osteoblast",41,0.2,1,1
+"zscape 72 hpf","osteoblast",41,0.3,1,1
+"zscape 72 hpf","osteoblast",41,0.5,1,1
+"zscape 72 hpf","osteoblast",41,0.8,2,0
+"zscape 72 hpf","osteoblast",41,1,2,1
+"zscape 72 hpf","osteoblast",41,1.5,5,2
+"zscape 72 hpf","osteoblast",41,2,7,1
+"zscape 72 hpf","osteoblast",42,0.1,1,1
+"zscape 72 hpf","osteoblast",42,0.2,1,1
+"zscape 72 hpf","osteoblast",42,0.3,1,1
+"zscape 72 hpf","osteoblast",42,0.5,1,1
+"zscape 72 hpf","osteoblast",42,0.8,2,1
+"zscape 72 hpf","osteoblast",42,1,2,1
+"zscape 72 hpf","osteoblast",42,1.5,6,1
+"zscape 72 hpf","osteoblast",42,2,5,2
+"zscape 72 hpf","osteoblast",43,0.1,1,1
+"zscape 72 hpf","osteoblast",43,0.2,1,1
+"zscape 72 hpf","osteoblast",43,0.3,1,1
+"zscape 72 hpf","osteoblast",43,0.5,1,1
+"zscape 72 hpf","osteoblast",43,0.8,2,1
+"zscape 72 hpf","osteoblast",43,1,2,1
+"zscape 72 hpf","osteoblast",43,1.5,5,1
+"zscape 72 hpf","osteoblast",43,2,4,2
+"zscape 72 hpf","osteoblast",44,0.1,1,1
+"zscape 72 hpf","osteoblast",44,0.2,1,1
+"zscape 72 hpf","osteoblast",44,0.3,1,1
+"zscape 72 hpf","osteoblast",44,0.5,1,1
+"zscape 72 hpf","osteoblast",44,0.8,2,1
+"zscape 72 hpf","osteoblast",44,1,2,1
+"zscape 72 hpf","osteoblast",44,1.5,5,2
+"zscape 72 hpf","osteoblast",44,2,5,2
+"zscape 72 hpf","osteoblast",45,0.1,1,1
+"zscape 72 hpf","osteoblast",45,0.2,1,1
+"zscape 72 hpf","osteoblast",45,0.3,1,1
+"zscape 72 hpf","osteoblast",45,0.5,1,1
+"zscape 72 hpf","osteoblast",45,0.8,2,1
+"zscape 72 hpf","osteoblast",45,1,3,2
+"zscape 72 hpf","osteoblast",45,1.5,6,2
+"zscape 72 hpf","osteoblast",45,2,5,1
+"zscape 72 hpf","osteoblast",46,0.1,1,1
+"zscape 72 hpf","osteoblast",46,0.2,1,1
+"zscape 72 hpf","osteoblast",46,0.3,1,1
+"zscape 72 hpf","osteoblast",46,0.5,1,1
+"zscape 72 hpf","osteoblast",46,0.8,2,1
+"zscape 72 hpf","osteoblast",46,1,2,1
+"zscape 72 hpf","osteoblast",46,1.5,5,1
+"zscape 72 hpf","osteoblast",46,2,6,2
+"zscape 72 hpf","osteoblast",47,0.1,1,1
+"zscape 72 hpf","osteoblast",47,0.2,1,1
+"zscape 72 hpf","osteoblast",47,0.3,1,1
+"zscape 72 hpf","osteoblast",47,0.5,1,1
+"zscape 72 hpf","osteoblast",47,0.8,2,1
+"zscape 72 hpf","osteoblast",47,1,2,1
+"zscape 72 hpf","osteoblast",47,1.5,5,3
+"zscape 72 hpf","osteoblast",47,2,5,2
+"zscape 72 hpf","osteoblast",48,0.1,1,1
+"zscape 72 hpf","osteoblast",48,0.2,1,1
+"zscape 72 hpf","osteoblast",48,0.3,1,1
+"zscape 72 hpf","osteoblast",48,0.5,1,1
+"zscape 72 hpf","osteoblast",48,0.8,2,1
+"zscape 72 hpf","osteoblast",48,1,3,2
+"zscape 72 hpf","osteoblast",48,1.5,5,1
+"zscape 72 hpf","osteoblast",48,2,4,1
+"zscape 72 hpf","osteoblast",49,0.1,1,1
+"zscape 72 hpf","osteoblast",49,0.2,1,1
+"zscape 72 hpf","osteoblast",49,0.3,1,1
+"zscape 72 hpf","osteoblast",49,0.5,1,1
+"zscape 72 hpf","osteoblast",49,0.8,2,1
+"zscape 72 hpf","osteoblast",49,1,3,1
+"zscape 72 hpf","osteoblast",49,1.5,7,3
+"zscape 72 hpf","osteoblast",49,2,6,2
+"zscape 72 hpf","osteoblast",50,0.1,1,1
+"zscape 72 hpf","osteoblast",50,0.2,1,1
+"zscape 72 hpf","osteoblast",50,0.3,1,1
+"zscape 72 hpf","osteoblast",50,0.5,1,1
+"zscape 72 hpf","osteoblast",50,0.8,2,1
+"zscape 72 hpf","osteoblast",50,1,2,1
+"zscape 72 hpf","osteoblast",50,1.5,6,1
+"zscape 72 hpf","osteoblast",50,2,4,1
+"Fabian 5 dpf","cartilage",1,0.1,1,1
+"Fabian 5 dpf","cartilage",1,0.2,1,1
+"Fabian 5 dpf","cartilage",1,0.3,1,1
+"Fabian 5 dpf","cartilage",1,0.5,2,2
+"Fabian 5 dpf","cartilage",1,0.8,2,2
+"Fabian 5 dpf","cartilage",1,1,3,2
+"Fabian 5 dpf","cartilage",1,1.5,6,4
+"Fabian 5 dpf","cartilage",1,2,8,6
+"Fabian 5 dpf","cartilage",2,0.1,1,1
+"Fabian 5 dpf","cartilage",2,0.2,1,1
+"Fabian 5 dpf","cartilage",2,0.3,1,1
+"Fabian 5 dpf","cartilage",2,0.5,2,2
+"Fabian 5 dpf","cartilage",2,0.8,3,2
+"Fabian 5 dpf","cartilage",2,1,4,2
+"Fabian 5 dpf","cartilage",2,1.5,6,5
+"Fabian 5 dpf","cartilage",2,2,7,7
+"Fabian 5 dpf","cartilage",3,0.1,1,1
+"Fabian 5 dpf","cartilage",3,0.2,1,1
+"Fabian 5 dpf","cartilage",3,0.3,1,1
+"Fabian 5 dpf","cartilage",3,0.5,2,2
+"Fabian 5 dpf","cartilage",3,0.8,3,3
+"Fabian 5 dpf","cartilage",3,1,4,3
+"Fabian 5 dpf","cartilage",3,1.5,7,4
+"Fabian 5 dpf","cartilage",3,2,8,6
+"Fabian 5 dpf","cartilage",4,0.1,1,1
+"Fabian 5 dpf","cartilage",4,0.2,1,1
+"Fabian 5 dpf","cartilage",4,0.3,1,1
+"Fabian 5 dpf","cartilage",4,0.5,2,2
+"Fabian 5 dpf","cartilage",4,0.8,4,3
+"Fabian 5 dpf","cartilage",4,1,4,3
+"Fabian 5 dpf","cartilage",4,1.5,5,4
+"Fabian 5 dpf","cartilage",4,2,7,6
+"Fabian 5 dpf","cartilage",5,0.1,1,1
+"Fabian 5 dpf","cartilage",5,0.2,1,1
+"Fabian 5 dpf","cartilage",5,0.3,1,1
+"Fabian 5 dpf","cartilage",5,0.5,2,2
+"Fabian 5 dpf","cartilage",5,0.8,3,2
+"Fabian 5 dpf","cartilage",5,1,4,3
+"Fabian 5 dpf","cartilage",5,1.5,5,4
+"Fabian 5 dpf","cartilage",5,2,8,6
+"Fabian 5 dpf","cartilage",6,0.1,1,1
+"Fabian 5 dpf","cartilage",6,0.2,1,1
+"Fabian 5 dpf","cartilage",6,0.3,1,1
+"Fabian 5 dpf","cartilage",6,0.5,2,2
+"Fabian 5 dpf","cartilage",6,0.8,4,3
+"Fabian 5 dpf","cartilage",6,1,4,3
+"Fabian 5 dpf","cartilage",6,1.5,6,4
+"Fabian 5 dpf","cartilage",6,2,8,6
+"Fabian 5 dpf","cartilage",7,0.1,1,1
+"Fabian 5 dpf","cartilage",7,0.2,1,1
+"Fabian 5 dpf","cartilage",7,0.3,1,1
+"Fabian 5 dpf","cartilage",7,0.5,2,2
+"Fabian 5 dpf","cartilage",7,0.8,3,2
+"Fabian 5 dpf","cartilage",7,1,4,2
+"Fabian 5 dpf","cartilage",7,1.5,7,4
+"Fabian 5 dpf","cartilage",7,2,8,6
+"Fabian 5 dpf","cartilage",8,0.1,1,1
+"Fabian 5 dpf","cartilage",8,0.2,1,1
+"Fabian 5 dpf","cartilage",8,0.3,1,1
+"Fabian 5 dpf","cartilage",8,0.5,2,2
+"Fabian 5 dpf","cartilage",8,0.8,3,3
+"Fabian 5 dpf","cartilage",8,1,4,4
+"Fabian 5 dpf","cartilage",8,1.5,6,5
+"Fabian 5 dpf","cartilage",8,2,8,6
+"Fabian 5 dpf","cartilage",9,0.1,1,1
+"Fabian 5 dpf","cartilage",9,0.2,1,1
+"Fabian 5 dpf","cartilage",9,0.3,1,1
+"Fabian 5 dpf","cartilage",9,0.5,2,2
+"Fabian 5 dpf","cartilage",9,0.8,3,2
+"Fabian 5 dpf","cartilage",9,1,3,2
+"Fabian 5 dpf","cartilage",9,1.5,6,5
+"Fabian 5 dpf","cartilage",9,2,7,5
+"Fabian 5 dpf","cartilage",10,0.1,1,1
+"Fabian 5 dpf","cartilage",10,0.2,1,1
+"Fabian 5 dpf","cartilage",10,0.3,1,1
+"Fabian 5 dpf","cartilage",10,0.5,2,2
+"Fabian 5 dpf","cartilage",10,0.8,3,2
+"Fabian 5 dpf","cartilage",10,1,3,2
+"Fabian 5 dpf","cartilage",10,1.5,6,4
+"Fabian 5 dpf","cartilage",10,2,9,6
+"Fabian 5 dpf","cartilage",11,0.1,1,1
+"Fabian 5 dpf","cartilage",11,0.2,1,1
+"Fabian 5 dpf","cartilage",11,0.3,1,1
+"Fabian 5 dpf","cartilage",11,0.5,2,2
+"Fabian 5 dpf","cartilage",11,0.8,3,2
+"Fabian 5 dpf","cartilage",11,1,4,2
+"Fabian 5 dpf","cartilage",11,1.5,7,6
+"Fabian 5 dpf","cartilage",11,2,9,6
+"Fabian 5 dpf","cartilage",12,0.1,1,1
+"Fabian 5 dpf","cartilage",12,0.2,1,1
+"Fabian 5 dpf","cartilage",12,0.3,1,1
+"Fabian 5 dpf","cartilage",12,0.5,2,2
+"Fabian 5 dpf","cartilage",12,0.8,3,3
+"Fabian 5 dpf","cartilage",12,1,3,3
+"Fabian 5 dpf","cartilage",12,1.5,5,4
+"Fabian 5 dpf","cartilage",12,2,8,5
+"Fabian 5 dpf","cartilage",13,0.1,1,1
+"Fabian 5 dpf","cartilage",13,0.2,1,1
+"Fabian 5 dpf","cartilage",13,0.3,1,1
+"Fabian 5 dpf","cartilage",13,0.5,2,2
+"Fabian 5 dpf","cartilage",13,0.8,3,2
+"Fabian 5 dpf","cartilage",13,1,4,3
+"Fabian 5 dpf","cartilage",13,1.5,6,4
+"Fabian 5 dpf","cartilage",13,2,7,4
+"Fabian 5 dpf","cartilage",14,0.1,1,1
+"Fabian 5 dpf","cartilage",14,0.2,1,1
+"Fabian 5 dpf","cartilage",14,0.3,1,1
+"Fabian 5 dpf","cartilage",14,0.5,2,2
+"Fabian 5 dpf","cartilage",14,0.8,3,2
+"Fabian 5 dpf","cartilage",14,1,4,2
+"Fabian 5 dpf","cartilage",14,1.5,6,4
+"Fabian 5 dpf","cartilage",14,2,8,5
+"Fabian 5 dpf","cartilage",15,0.1,1,1
+"Fabian 5 dpf","cartilage",15,0.2,1,1
+"Fabian 5 dpf","cartilage",15,0.3,1,1
+"Fabian 5 dpf","cartilage",15,0.5,2,2
+"Fabian 5 dpf","cartilage",15,0.8,3,1
+"Fabian 5 dpf","cartilage",15,1,4,3
+"Fabian 5 dpf","cartilage",15,1.5,6,5
+"Fabian 5 dpf","cartilage",15,2,8,5
+"Fabian 5 dpf","cartilage",16,0.1,1,1
+"Fabian 5 dpf","cartilage",16,0.2,1,1
+"Fabian 5 dpf","cartilage",16,0.3,1,1
+"Fabian 5 dpf","cartilage",16,0.5,2,2
+"Fabian 5 dpf","cartilage",16,0.8,3,2
+"Fabian 5 dpf","cartilage",16,1,4,2
+"Fabian 5 dpf","cartilage",16,1.5,6,5
+"Fabian 5 dpf","cartilage",16,2,6,5
+"Fabian 5 dpf","cartilage",17,0.1,1,1
+"Fabian 5 dpf","cartilage",17,0.2,1,1
+"Fabian 5 dpf","cartilage",17,0.3,1,1
+"Fabian 5 dpf","cartilage",17,0.5,2,2
+"Fabian 5 dpf","cartilage",17,0.8,4,3
+"Fabian 5 dpf","cartilage",17,1,4,3
+"Fabian 5 dpf","cartilage",17,1.5,6,4
+"Fabian 5 dpf","cartilage",17,2,8,5
+"Fabian 5 dpf","cartilage",18,0.1,1,1
+"Fabian 5 dpf","cartilage",18,0.2,1,1
+"Fabian 5 dpf","cartilage",18,0.3,1,1
+"Fabian 5 dpf","cartilage",18,0.5,2,2
+"Fabian 5 dpf","cartilage",18,0.8,2,2
+"Fabian 5 dpf","cartilage",18,1,3,3
+"Fabian 5 dpf","cartilage",18,1.5,6,3
+"Fabian 5 dpf","cartilage",18,2,9,7
+"Fabian 5 dpf","cartilage",19,0.1,1,1
+"Fabian 5 dpf","cartilage",19,0.2,1,1
+"Fabian 5 dpf","cartilage",19,0.3,1,1
+"Fabian 5 dpf","cartilage",19,0.5,2,1
+"Fabian 5 dpf","cartilage",19,0.8,3,2
+"Fabian 5 dpf","cartilage",19,1,4,3
+"Fabian 5 dpf","cartilage",19,1.5,6,5
+"Fabian 5 dpf","cartilage",19,2,10,9
+"Fabian 5 dpf","cartilage",20,0.1,1,1
+"Fabian 5 dpf","cartilage",20,0.2,1,1
+"Fabian 5 dpf","cartilage",20,0.3,1,1
+"Fabian 5 dpf","cartilage",20,0.5,2,2
+"Fabian 5 dpf","cartilage",20,0.8,3,1
+"Fabian 5 dpf","cartilage",20,1,4,2
+"Fabian 5 dpf","cartilage",20,1.5,5,3
+"Fabian 5 dpf","cartilage",20,2,8,5
+"Fabian 5 dpf","cartilage",21,0.1,1,1
+"Fabian 5 dpf","cartilage",21,0.2,1,1
+"Fabian 5 dpf","cartilage",21,0.3,1,1
+"Fabian 5 dpf","cartilage",21,0.5,2,2
+"Fabian 5 dpf","cartilage",21,0.8,3,2
+"Fabian 5 dpf","cartilage",21,1,4,2
+"Fabian 5 dpf","cartilage",21,1.5,7,6
+"Fabian 5 dpf","cartilage",21,2,8,5
+"Fabian 5 dpf","cartilage",22,0.1,1,1
+"Fabian 5 dpf","cartilage",22,0.2,1,1
+"Fabian 5 dpf","cartilage",22,0.3,1,1
+"Fabian 5 dpf","cartilage",22,0.5,1,1
+"Fabian 5 dpf","cartilage",22,0.8,3,2
+"Fabian 5 dpf","cartilage",22,1,4,3
+"Fabian 5 dpf","cartilage",22,1.5,7,6
+"Fabian 5 dpf","cartilage",22,2,7,6
+"Fabian 5 dpf","cartilage",23,0.1,1,1
+"Fabian 5 dpf","cartilage",23,0.2,1,1
+"Fabian 5 dpf","cartilage",23,0.3,1,1
+"Fabian 5 dpf","cartilage",23,0.5,2,2
+"Fabian 5 dpf","cartilage",23,0.8,3,2
+"Fabian 5 dpf","cartilage",23,1,4,2
+"Fabian 5 dpf","cartilage",23,1.5,6,5
+"Fabian 5 dpf","cartilage",23,2,9,8
+"Fabian 5 dpf","cartilage",24,0.1,1,1
+"Fabian 5 dpf","cartilage",24,0.2,1,1
+"Fabian 5 dpf","cartilage",24,0.3,1,1
+"Fabian 5 dpf","cartilage",24,0.5,2,2
+"Fabian 5 dpf","cartilage",24,0.8,3,2
+"Fabian 5 dpf","cartilage",24,1,3,2
+"Fabian 5 dpf","cartilage",24,1.5,7,4
+"Fabian 5 dpf","cartilage",24,2,10,7
+"Fabian 5 dpf","cartilage",25,0.1,1,1
+"Fabian 5 dpf","cartilage",25,0.2,1,1
+"Fabian 5 dpf","cartilage",25,0.3,1,1
+"Fabian 5 dpf","cartilage",25,0.5,2,2
+"Fabian 5 dpf","cartilage",25,0.8,4,3
+"Fabian 5 dpf","cartilage",25,1,4,3
+"Fabian 5 dpf","cartilage",25,1.5,6,5
+"Fabian 5 dpf","cartilage",25,2,8,6
+"Fabian 5 dpf","cartilage",26,0.1,1,1
+"Fabian 5 dpf","cartilage",26,0.2,1,1
+"Fabian 5 dpf","cartilage",26,0.3,1,1
+"Fabian 5 dpf","cartilage",26,0.5,1,1
+"Fabian 5 dpf","cartilage",26,0.8,3,2
+"Fabian 5 dpf","cartilage",26,1,4,2
+"Fabian 5 dpf","cartilage",26,1.5,6,4
+"Fabian 5 dpf","cartilage",26,2,7,5
+"Fabian 5 dpf","cartilage",27,0.1,1,1
+"Fabian 5 dpf","cartilage",27,0.2,1,1
+"Fabian 5 dpf","cartilage",27,0.3,1,1
+"Fabian 5 dpf","cartilage",27,0.5,2,1
+"Fabian 5 dpf","cartilage",27,0.8,3,2
+"Fabian 5 dpf","cartilage",27,1,4,3
+"Fabian 5 dpf","cartilage",27,1.5,7,5
+"Fabian 5 dpf","cartilage",27,2,8,6
+"Fabian 5 dpf","cartilage",28,0.1,1,1
+"Fabian 5 dpf","cartilage",28,0.2,1,1
+"Fabian 5 dpf","cartilage",28,0.3,1,1
+"Fabian 5 dpf","cartilage",28,0.5,2,1
+"Fabian 5 dpf","cartilage",28,0.8,3,2
+"Fabian 5 dpf","cartilage",28,1,4,3
+"Fabian 5 dpf","cartilage",28,1.5,6,4
+"Fabian 5 dpf","cartilage",28,2,7,4
+"Fabian 5 dpf","cartilage",29,0.1,1,1
+"Fabian 5 dpf","cartilage",29,0.2,1,1
+"Fabian 5 dpf","cartilage",29,0.3,1,1
+"Fabian 5 dpf","cartilage",29,0.5,2,2
+"Fabian 5 dpf","cartilage",29,0.8,3,2
+"Fabian 5 dpf","cartilage",29,1,4,2
+"Fabian 5 dpf","cartilage",29,1.5,5,2
+"Fabian 5 dpf","cartilage",29,2,8,7
+"Fabian 5 dpf","cartilage",30,0.1,1,1
+"Fabian 5 dpf","cartilage",30,0.2,1,1
+"Fabian 5 dpf","cartilage",30,0.3,1,1
+"Fabian 5 dpf","cartilage",30,0.5,2,2
+"Fabian 5 dpf","cartilage",30,0.8,3,1
+"Fabian 5 dpf","cartilage",30,1,4,2
+"Fabian 5 dpf","cartilage",30,1.5,7,4
+"Fabian 5 dpf","cartilage",30,2,8,5
+"Fabian 5 dpf","cartilage",31,0.1,1,1
+"Fabian 5 dpf","cartilage",31,0.2,1,1
+"Fabian 5 dpf","cartilage",31,0.3,1,1
+"Fabian 5 dpf","cartilage",31,0.5,2,2
+"Fabian 5 dpf","cartilage",31,0.8,3,1
+"Fabian 5 dpf","cartilage",31,1,3,2
+"Fabian 5 dpf","cartilage",31,1.5,6,4
+"Fabian 5 dpf","cartilage",31,2,7,4
+"Fabian 5 dpf","cartilage",32,0.1,1,1
+"Fabian 5 dpf","cartilage",32,0.2,1,1
+"Fabian 5 dpf","cartilage",32,0.3,1,1
+"Fabian 5 dpf","cartilage",32,0.5,2,2
+"Fabian 5 dpf","cartilage",32,0.8,3,1
+"Fabian 5 dpf","cartilage",32,1,5,3
+"Fabian 5 dpf","cartilage",32,1.5,7,5
+"Fabian 5 dpf","cartilage",32,2,9,5
+"Fabian 5 dpf","cartilage",33,0.1,1,1
+"Fabian 5 dpf","cartilage",33,0.2,1,1
+"Fabian 5 dpf","cartilage",33,0.3,1,1
+"Fabian 5 dpf","cartilage",33,0.5,2,2
+"Fabian 5 dpf","cartilage",33,0.8,3,2
+"Fabian 5 dpf","cartilage",33,1,4,3
+"Fabian 5 dpf","cartilage",33,1.5,6,5
+"Fabian 5 dpf","cartilage",33,2,7,5
+"Fabian 5 dpf","cartilage",34,0.1,1,1
+"Fabian 5 dpf","cartilage",34,0.2,1,1
+"Fabian 5 dpf","cartilage",34,0.3,1,1
+"Fabian 5 dpf","cartilage",34,0.5,2,2
+"Fabian 5 dpf","cartilage",34,0.8,3,2
+"Fabian 5 dpf","cartilage",34,1,4,3
+"Fabian 5 dpf","cartilage",34,1.5,6,5
+"Fabian 5 dpf","cartilage",34,2,10,8
+"Fabian 5 dpf","cartilage",35,0.1,1,1
+"Fabian 5 dpf","cartilage",35,0.2,1,1
+"Fabian 5 dpf","cartilage",35,0.3,1,1
+"Fabian 5 dpf","cartilage",35,0.5,2,2
+"Fabian 5 dpf","cartilage",35,0.8,3,2
+"Fabian 5 dpf","cartilage",35,1,4,3
+"Fabian 5 dpf","cartilage",35,1.5,6,4
+"Fabian 5 dpf","cartilage",35,2,9,7
+"Fabian 5 dpf","cartilage",36,0.1,1,1
+"Fabian 5 dpf","cartilage",36,0.2,1,1
+"Fabian 5 dpf","cartilage",36,0.3,1,1
+"Fabian 5 dpf","cartilage",36,0.5,2,2
+"Fabian 5 dpf","cartilage",36,0.8,2,2
+"Fabian 5 dpf","cartilage",36,1,3,2
+"Fabian 5 dpf","cartilage",36,1.5,5,3
+"Fabian 5 dpf","cartilage",36,2,10,8
+"Fabian 5 dpf","cartilage",37,0.1,1,1
+"Fabian 5 dpf","cartilage",37,0.2,1,1
+"Fabian 5 dpf","cartilage",37,0.3,1,1
+"Fabian 5 dpf","cartilage",37,0.5,2,2
+"Fabian 5 dpf","cartilage",37,0.8,3,2
+"Fabian 5 dpf","cartilage",37,1,4,3
+"Fabian 5 dpf","cartilage",37,1.5,5,4
+"Fabian 5 dpf","cartilage",37,2,7,6
+"Fabian 5 dpf","cartilage",38,0.1,1,1
+"Fabian 5 dpf","cartilage",38,0.2,1,1
+"Fabian 5 dpf","cartilage",38,0.3,1,1
+"Fabian 5 dpf","cartilage",38,0.5,2,2
+"Fabian 5 dpf","cartilage",38,0.8,3,2
+"Fabian 5 dpf","cartilage",38,1,4,3
+"Fabian 5 dpf","cartilage",38,1.5,7,5
+"Fabian 5 dpf","cartilage",38,2,8,5
+"Fabian 5 dpf","cartilage",39,0.1,1,1
+"Fabian 5 dpf","cartilage",39,0.2,1,1
+"Fabian 5 dpf","cartilage",39,0.3,1,1
+"Fabian 5 dpf","cartilage",39,0.5,2,2
+"Fabian 5 dpf","cartilage",39,0.8,3,1
+"Fabian 5 dpf","cartilage",39,1,4,3
+"Fabian 5 dpf","cartilage",39,1.5,7,5
+"Fabian 5 dpf","cartilage",39,2,6,4
+"Fabian 5 dpf","cartilage",40,0.1,1,1
+"Fabian 5 dpf","cartilage",40,0.2,1,1
+"Fabian 5 dpf","cartilage",40,0.3,1,1
+"Fabian 5 dpf","cartilage",40,0.5,2,2
+"Fabian 5 dpf","cartilage",40,0.8,3,2
+"Fabian 5 dpf","cartilage",40,1,3,2
+"Fabian 5 dpf","cartilage",40,1.5,6,5
+"Fabian 5 dpf","cartilage",40,2,6,5
+"Fabian 5 dpf","cartilage",41,0.1,1,1
+"Fabian 5 dpf","cartilage",41,0.2,1,1
+"Fabian 5 dpf","cartilage",41,0.3,1,1
+"Fabian 5 dpf","cartilage",41,0.5,1,1
+"Fabian 5 dpf","cartilage",41,0.8,3,3
+"Fabian 5 dpf","cartilage",41,1,4,3
+"Fabian 5 dpf","cartilage",41,1.5,7,6
+"Fabian 5 dpf","cartilage",41,2,9,6
+"Fabian 5 dpf","cartilage",42,0.1,1,1
+"Fabian 5 dpf","cartilage",42,0.2,1,1
+"Fabian 5 dpf","cartilage",42,0.3,1,1
+"Fabian 5 dpf","cartilage",42,0.5,2,2
+"Fabian 5 dpf","cartilage",42,0.8,2,2
+"Fabian 5 dpf","cartilage",42,1,3,2
+"Fabian 5 dpf","cartilage",42,1.5,6,5
+"Fabian 5 dpf","cartilage",42,2,8,5
+"Fabian 5 dpf","cartilage",43,0.1,1,1
+"Fabian 5 dpf","cartilage",43,0.2,1,1
+"Fabian 5 dpf","cartilage",43,0.3,1,1
+"Fabian 5 dpf","cartilage",43,0.5,2,2
+"Fabian 5 dpf","cartilage",43,0.8,3,2
+"Fabian 5 dpf","cartilage",43,1,4,3
+"Fabian 5 dpf","cartilage",43,1.5,6,4
+"Fabian 5 dpf","cartilage",43,2,8,5
+"Fabian 5 dpf","cartilage",44,0.1,1,1
+"Fabian 5 dpf","cartilage",44,0.2,1,1
+"Fabian 5 dpf","cartilage",44,0.3,1,1
+"Fabian 5 dpf","cartilage",44,0.5,2,2
+"Fabian 5 dpf","cartilage",44,0.8,2,2
+"Fabian 5 dpf","cartilage",44,1,4,3
+"Fabian 5 dpf","cartilage",44,1.5,5,3
+"Fabian 5 dpf","cartilage",44,2,8,6
+"Fabian 5 dpf","cartilage",45,0.1,1,1
+"Fabian 5 dpf","cartilage",45,0.2,1,1
+"Fabian 5 dpf","cartilage",45,0.3,1,1
+"Fabian 5 dpf","cartilage",45,0.5,2,2
+"Fabian 5 dpf","cartilage",45,0.8,2,1
+"Fabian 5 dpf","cartilage",45,1,4,3
+"Fabian 5 dpf","cartilage",45,1.5,6,4
+"Fabian 5 dpf","cartilage",45,2,7,5
+"Fabian 5 dpf","cartilage",46,0.1,1,1
+"Fabian 5 dpf","cartilage",46,0.2,1,1
+"Fabian 5 dpf","cartilage",46,0.3,1,1
+"Fabian 5 dpf","cartilage",46,0.5,2,2
+"Fabian 5 dpf","cartilage",46,0.8,2,2
+"Fabian 5 dpf","cartilage",46,1,3,2
+"Fabian 5 dpf","cartilage",46,1.5,7,5
+"Fabian 5 dpf","cartilage",46,2,8,5
+"Fabian 5 dpf","cartilage",47,0.1,1,1
+"Fabian 5 dpf","cartilage",47,0.2,1,1
+"Fabian 5 dpf","cartilage",47,0.3,1,1
+"Fabian 5 dpf","cartilage",47,0.5,2,2
+"Fabian 5 dpf","cartilage",47,0.8,3,1
+"Fabian 5 dpf","cartilage",47,1,3,1
+"Fabian 5 dpf","cartilage",47,1.5,6,4
+"Fabian 5 dpf","cartilage",47,2,9,5
+"Fabian 5 dpf","cartilage",48,0.1,1,1
+"Fabian 5 dpf","cartilage",48,0.2,1,1
+"Fabian 5 dpf","cartilage",48,0.3,1,1
+"Fabian 5 dpf","cartilage",48,0.5,2,2
+"Fabian 5 dpf","cartilage",48,0.8,3,2
+"Fabian 5 dpf","cartilage",48,1,4,3
+"Fabian 5 dpf","cartilage",48,1.5,7,5
+"Fabian 5 dpf","cartilage",48,2,9,7
+"Fabian 5 dpf","cartilage",49,0.1,1,1
+"Fabian 5 dpf","cartilage",49,0.2,1,1
+"Fabian 5 dpf","cartilage",49,0.3,1,1
+"Fabian 5 dpf","cartilage",49,0.5,2,1
+"Fabian 5 dpf","cartilage",49,0.8,3,2
+"Fabian 5 dpf","cartilage",49,1,4,3
+"Fabian 5 dpf","cartilage",49,1.5,6,4
+"Fabian 5 dpf","cartilage",49,2,7,5
+"Fabian 5 dpf","cartilage",50,0.1,1,1
+"Fabian 5 dpf","cartilage",50,0.2,1,1
+"Fabian 5 dpf","cartilage",50,0.3,1,1
+"Fabian 5 dpf","cartilage",50,0.5,2,2
+"Fabian 5 dpf","cartilage",50,0.8,3,2
+"Fabian 5 dpf","cartilage",50,1,4,2
+"Fabian 5 dpf","cartilage",50,1.5,5,3
+"Fabian 5 dpf","cartilage",50,2,7,4
+"Fabian 5 dpf","osteoblast",1,0.1,1,1
+"Fabian 5 dpf","osteoblast",1,0.2,1,1
+"Fabian 5 dpf","osteoblast",1,0.3,2,2
+"Fabian 5 dpf","osteoblast",1,0.5,2,2
+"Fabian 5 dpf","osteoblast",1,0.8,3,3
+"Fabian 5 dpf","osteoblast",1,1,4,4
+"Fabian 5 dpf","osteoblast",1,1.5,6,5
+"Fabian 5 dpf","osteoblast",1,2,6,5
+"Fabian 5 dpf","osteoblast",2,0.1,1,1
+"Fabian 5 dpf","osteoblast",2,0.2,1,1
+"Fabian 5 dpf","osteoblast",2,0.3,2,2
+"Fabian 5 dpf","osteoblast",2,0.5,2,2
+"Fabian 5 dpf","osteoblast",2,0.8,3,3
+"Fabian 5 dpf","osteoblast",2,1,4,4
+"Fabian 5 dpf","osteoblast",2,1.5,7,6
+"Fabian 5 dpf","osteoblast",2,2,7,5
+"Fabian 5 dpf","osteoblast",3,0.1,1,1
+"Fabian 5 dpf","osteoblast",3,0.2,1,1
+"Fabian 5 dpf","osteoblast",3,0.3,1,1
+"Fabian 5 dpf","osteoblast",3,0.5,2,2
+"Fabian 5 dpf","osteoblast",3,0.8,3,2
+"Fabian 5 dpf","osteoblast",3,1,4,4
+"Fabian 5 dpf","osteoblast",3,1.5,6,5
+"Fabian 5 dpf","osteoblast",3,2,8,7
+"Fabian 5 dpf","osteoblast",4,0.1,1,1
+"Fabian 5 dpf","osteoblast",4,0.2,1,1
+"Fabian 5 dpf","osteoblast",4,0.3,2,2
+"Fabian 5 dpf","osteoblast",4,0.5,2,2
+"Fabian 5 dpf","osteoblast",4,0.8,3,3
+"Fabian 5 dpf","osteoblast",4,1,4,4
+"Fabian 5 dpf","osteoblast",4,1.5,6,5
+"Fabian 5 dpf","osteoblast",4,2,7,6
+"Fabian 5 dpf","osteoblast",5,0.1,1,1
+"Fabian 5 dpf","osteoblast",5,0.2,1,1
+"Fabian 5 dpf","osteoblast",5,0.3,2,2
+"Fabian 5 dpf","osteoblast",5,0.5,2,2
+"Fabian 5 dpf","osteoblast",5,0.8,3,3
+"Fabian 5 dpf","osteoblast",5,1,4,4
+"Fabian 5 dpf","osteoblast",5,1.5,6,5
+"Fabian 5 dpf","osteoblast",5,2,7,5
+"Fabian 5 dpf","osteoblast",6,0.1,1,1
+"Fabian 5 dpf","osteoblast",6,0.2,1,1
+"Fabian 5 dpf","osteoblast",6,0.3,2,2
+"Fabian 5 dpf","osteoblast",6,0.5,2,2
+"Fabian 5 dpf","osteoblast",6,0.8,3,3
+"Fabian 5 dpf","osteoblast",6,1,4,4
+"Fabian 5 dpf","osteoblast",6,1.5,5,5
+"Fabian 5 dpf","osteoblast",6,2,7,5
+"Fabian 5 dpf","osteoblast",7,0.1,1,1
+"Fabian 5 dpf","osteoblast",7,0.2,1,1
+"Fabian 5 dpf","osteoblast",7,0.3,2,2
+"Fabian 5 dpf","osteoblast",7,0.5,2,2
+"Fabian 5 dpf","osteoblast",7,0.8,3,3
+"Fabian 5 dpf","osteoblast",7,1,4,4
+"Fabian 5 dpf","osteoblast",7,1.5,6,5
+"Fabian 5 dpf","osteoblast",7,2,7,5
+"Fabian 5 dpf","osteoblast",8,0.1,1,1
+"Fabian 5 dpf","osteoblast",8,0.2,1,1
+"Fabian 5 dpf","osteoblast",8,0.3,2,2
+"Fabian 5 dpf","osteoblast",8,0.5,2,2
+"Fabian 5 dpf","osteoblast",8,0.8,3,3
+"Fabian 5 dpf","osteoblast",8,1,4,4
+"Fabian 5 dpf","osteoblast",8,1.5,7,6
+"Fabian 5 dpf","osteoblast",8,2,7,5
+"Fabian 5 dpf","osteoblast",9,0.1,1,1
+"Fabian 5 dpf","osteoblast",9,0.2,1,1
+"Fabian 5 dpf","osteoblast",9,0.3,2,2
+"Fabian 5 dpf","osteoblast",9,0.5,2,2
+"Fabian 5 dpf","osteoblast",9,0.8,4,3
+"Fabian 5 dpf","osteoblast",9,1,4,4
+"Fabian 5 dpf","osteoblast",9,1.5,6,5
+"Fabian 5 dpf","osteoblast",9,2,8,6
+"Fabian 5 dpf","osteoblast",10,0.1,1,1
+"Fabian 5 dpf","osteoblast",10,0.2,1,1
+"Fabian 5 dpf","osteoblast",10,0.3,2,2
+"Fabian 5 dpf","osteoblast",10,0.5,2,2
+"Fabian 5 dpf","osteoblast",10,0.8,3,3
+"Fabian 5 dpf","osteoblast",10,1,4,4
+"Fabian 5 dpf","osteoblast",10,1.5,6,4
+"Fabian 5 dpf","osteoblast",10,2,8,7
+"Fabian 5 dpf","osteoblast",11,0.1,1,1
+"Fabian 5 dpf","osteoblast",11,0.2,1,1
+"Fabian 5 dpf","osteoblast",11,0.3,2,2
+"Fabian 5 dpf","osteoblast",11,0.5,2,2
+"Fabian 5 dpf","osteoblast",11,0.8,3,3
+"Fabian 5 dpf","osteoblast",11,1,4,4
+"Fabian 5 dpf","osteoblast",11,1.5,6,6
+"Fabian 5 dpf","osteoblast",11,2,6,5
+"Fabian 5 dpf","osteoblast",12,0.1,1,1
+"Fabian 5 dpf","osteoblast",12,0.2,1,1
+"Fabian 5 dpf","osteoblast",12,0.3,2,2
+"Fabian 5 dpf","osteoblast",12,0.5,2,2
+"Fabian 5 dpf","osteoblast",12,0.8,3,3
+"Fabian 5 dpf","osteoblast",12,1,4,4
+"Fabian 5 dpf","osteoblast",12,1.5,7,5
+"Fabian 5 dpf","osteoblast",12,2,7,5
+"Fabian 5 dpf","osteoblast",13,0.1,1,1
+"Fabian 5 dpf","osteoblast",13,0.2,1,1
+"Fabian 5 dpf","osteoblast",13,0.3,2,2
+"Fabian 5 dpf","osteoblast",13,0.5,2,2
+"Fabian 5 dpf","osteoblast",13,0.8,4,4
+"Fabian 5 dpf","osteoblast",13,1,4,4
+"Fabian 5 dpf","osteoblast",13,1.5,6,4
+"Fabian 5 dpf","osteoblast",13,2,7,5
+"Fabian 5 dpf","osteoblast",14,0.1,1,1
+"Fabian 5 dpf","osteoblast",14,0.2,1,1
+"Fabian 5 dpf","osteoblast",14,0.3,2,2
+"Fabian 5 dpf","osteoblast",14,0.5,2,2
+"Fabian 5 dpf","osteoblast",14,0.8,3,3
+"Fabian 5 dpf","osteoblast",14,1,4,4
+"Fabian 5 dpf","osteoblast",14,1.5,6,5
+"Fabian 5 dpf","osteoblast",14,2,7,5
+"Fabian 5 dpf","osteoblast",15,0.1,1,1
+"Fabian 5 dpf","osteoblast",15,0.2,1,1
+"Fabian 5 dpf","osteoblast",15,0.3,2,2
+"Fabian 5 dpf","osteoblast",15,0.5,2,2
+"Fabian 5 dpf","osteoblast",15,0.8,4,4
+"Fabian 5 dpf","osteoblast",15,1,4,4
+"Fabian 5 dpf","osteoblast",15,1.5,5,4
+"Fabian 5 dpf","osteoblast",15,2,9,7
+"Fabian 5 dpf","osteoblast",16,0.1,1,1
+"Fabian 5 dpf","osteoblast",16,0.2,1,1
+"Fabian 5 dpf","osteoblast",16,0.3,2,2
+"Fabian 5 dpf","osteoblast",16,0.5,2,2
+"Fabian 5 dpf","osteoblast",16,0.8,3,3
+"Fabian 5 dpf","osteoblast",16,1,4,4
+"Fabian 5 dpf","osteoblast",16,1.5,6,5
+"Fabian 5 dpf","osteoblast",16,2,8,7
+"Fabian 5 dpf","osteoblast",17,0.1,1,1
+"Fabian 5 dpf","osteoblast",17,0.2,1,1
+"Fabian 5 dpf","osteoblast",17,0.3,2,2
+"Fabian 5 dpf","osteoblast",17,0.5,2,2
+"Fabian 5 dpf","osteoblast",17,0.8,3,3
+"Fabian 5 dpf","osteoblast",17,1,4,4
+"Fabian 5 dpf","osteoblast",17,1.5,6,5
+"Fabian 5 dpf","osteoblast",17,2,8,6
+"Fabian 5 dpf","osteoblast",18,0.1,1,1
+"Fabian 5 dpf","osteoblast",18,0.2,1,1
+"Fabian 5 dpf","osteoblast",18,0.3,1,1
+"Fabian 5 dpf","osteoblast",18,0.5,2,2
+"Fabian 5 dpf","osteoblast",18,0.8,4,4
+"Fabian 5 dpf","osteoblast",18,1,4,4
+"Fabian 5 dpf","osteoblast",18,1.5,6,5
+"Fabian 5 dpf","osteoblast",18,2,7,5
+"Fabian 5 dpf","osteoblast",19,0.1,1,1
+"Fabian 5 dpf","osteoblast",19,0.2,1,1
+"Fabian 5 dpf","osteoblast",19,0.3,2,2
+"Fabian 5 dpf","osteoblast",19,0.5,2,2
+"Fabian 5 dpf","osteoblast",19,0.8,3,3
+"Fabian 5 dpf","osteoblast",19,1,4,4
+"Fabian 5 dpf","osteoblast",19,1.5,6,5
+"Fabian 5 dpf","osteoblast",19,2,7,5
+"Fabian 5 dpf","osteoblast",20,0.1,1,1
+"Fabian 5 dpf","osteoblast",20,0.2,1,1
+"Fabian 5 dpf","osteoblast",20,0.3,2,2
+"Fabian 5 dpf","osteoblast",20,0.5,2,2
+"Fabian 5 dpf","osteoblast",20,0.8,3,3
+"Fabian 5 dpf","osteoblast",20,1,4,4
+"Fabian 5 dpf","osteoblast",20,1.5,6,4
+"Fabian 5 dpf","osteoblast",20,2,6,5
+"Fabian 5 dpf","osteoblast",21,0.1,1,1
+"Fabian 5 dpf","osteoblast",21,0.2,1,1
+"Fabian 5 dpf","osteoblast",21,0.3,2,2
+"Fabian 5 dpf","osteoblast",21,0.5,2,2
+"Fabian 5 dpf","osteoblast",21,0.8,3,3
+"Fabian 5 dpf","osteoblast",21,1,4,4
+"Fabian 5 dpf","osteoblast",21,1.5,6,5
+"Fabian 5 dpf","osteoblast",21,2,8,6
+"Fabian 5 dpf","osteoblast",22,0.1,1,1
+"Fabian 5 dpf","osteoblast",22,0.2,1,1
+"Fabian 5 dpf","osteoblast",22,0.3,2,2
+"Fabian 5 dpf","osteoblast",22,0.5,2,2
+"Fabian 5 dpf","osteoblast",22,0.8,3,3
+"Fabian 5 dpf","osteoblast",22,1,4,4
+"Fabian 5 dpf","osteoblast",22,1.5,7,6
+"Fabian 5 dpf","osteoblast",22,2,8,7
+"Fabian 5 dpf","osteoblast",23,0.1,1,1
+"Fabian 5 dpf","osteoblast",23,0.2,1,1
+"Fabian 5 dpf","osteoblast",23,0.3,2,2
+"Fabian 5 dpf","osteoblast",23,0.5,2,2
+"Fabian 5 dpf","osteoblast",23,0.8,3,3
+"Fabian 5 dpf","osteoblast",23,1,4,4
+"Fabian 5 dpf","osteoblast",23,1.5,6,6
+"Fabian 5 dpf","osteoblast",23,2,6,5
+"Fabian 5 dpf","osteoblast",24,0.1,1,1
+"Fabian 5 dpf","osteoblast",24,0.2,1,1
+"Fabian 5 dpf","osteoblast",24,0.3,2,2
+"Fabian 5 dpf","osteoblast",24,0.5,2,2
+"Fabian 5 dpf","osteoblast",24,0.8,4,4
+"Fabian 5 dpf","osteoblast",24,1,4,4
+"Fabian 5 dpf","osteoblast",24,1.5,6,6
+"Fabian 5 dpf","osteoblast",24,2,6,5
+"Fabian 5 dpf","osteoblast",25,0.1,1,1
+"Fabian 5 dpf","osteoblast",25,0.2,1,1
+"Fabian 5 dpf","osteoblast",25,0.3,2,2
+"Fabian 5 dpf","osteoblast",25,0.5,2,2
+"Fabian 5 dpf","osteoblast",25,0.8,3,3
+"Fabian 5 dpf","osteoblast",25,1,4,4
+"Fabian 5 dpf","osteoblast",25,1.5,6,5
+"Fabian 5 dpf","osteoblast",25,2,7,5
+"Fabian 5 dpf","osteoblast",26,0.1,1,1
+"Fabian 5 dpf","osteoblast",26,0.2,1,1
+"Fabian 5 dpf","osteoblast",26,0.3,2,2
+"Fabian 5 dpf","osteoblast",26,0.5,2,2
+"Fabian 5 dpf","osteoblast",26,0.8,4,4
+"Fabian 5 dpf","osteoblast",26,1,4,4
+"Fabian 5 dpf","osteoblast",26,1.5,6,5
+"Fabian 5 dpf","osteoblast",26,2,7,5
+"Fabian 5 dpf","osteoblast",27,0.1,1,1
+"Fabian 5 dpf","osteoblast",27,0.2,1,1
+"Fabian 5 dpf","osteoblast",27,0.3,2,2
+"Fabian 5 dpf","osteoblast",27,0.5,2,2
+"Fabian 5 dpf","osteoblast",27,0.8,4,4
+"Fabian 5 dpf","osteoblast",27,1,4,4
+"Fabian 5 dpf","osteoblast",27,1.5,6,5
+"Fabian 5 dpf","osteoblast",27,2,8,7
+"Fabian 5 dpf","osteoblast",28,0.1,1,1
+"Fabian 5 dpf","osteoblast",28,0.2,1,1
+"Fabian 5 dpf","osteoblast",28,0.3,2,2
+"Fabian 5 dpf","osteoblast",28,0.5,2,2
+"Fabian 5 dpf","osteoblast",28,0.8,3,3
+"Fabian 5 dpf","osteoblast",28,1,4,4
+"Fabian 5 dpf","osteoblast",28,1.5,6,6
+"Fabian 5 dpf","osteoblast",28,2,7,6
+"Fabian 5 dpf","osteoblast",29,0.1,1,1
+"Fabian 5 dpf","osteoblast",29,0.2,1,1
+"Fabian 5 dpf","osteoblast",29,0.3,2,2
+"Fabian 5 dpf","osteoblast",29,0.5,2,2
+"Fabian 5 dpf","osteoblast",29,0.8,3,3
+"Fabian 5 dpf","osteoblast",29,1,4,4
+"Fabian 5 dpf","osteoblast",29,1.5,6,5
+"Fabian 5 dpf","osteoblast",29,2,7,6
+"Fabian 5 dpf","osteoblast",30,0.1,1,1
+"Fabian 5 dpf","osteoblast",30,0.2,1,1
+"Fabian 5 dpf","osteoblast",30,0.3,2,2
+"Fabian 5 dpf","osteoblast",30,0.5,2,2
+"Fabian 5 dpf","osteoblast",30,0.8,3,3
+"Fabian 5 dpf","osteoblast",30,1,4,4
+"Fabian 5 dpf","osteoblast",30,1.5,6,5
+"Fabian 5 dpf","osteoblast",30,2,7,5
+"Fabian 5 dpf","osteoblast",31,0.1,1,1
+"Fabian 5 dpf","osteoblast",31,0.2,1,1
+"Fabian 5 dpf","osteoblast",31,0.3,2,2
+"Fabian 5 dpf","osteoblast",31,0.5,2,2
+"Fabian 5 dpf","osteoblast",31,0.8,3,3
+"Fabian 5 dpf","osteoblast",31,1,4,4
+"Fabian 5 dpf","osteoblast",31,1.5,6,5
+"Fabian 5 dpf","osteoblast",31,2,9,7
+"Fabian 5 dpf","osteoblast",32,0.1,1,1
+"Fabian 5 dpf","osteoblast",32,0.2,1,1
+"Fabian 5 dpf","osteoblast",32,0.3,2,2
+"Fabian 5 dpf","osteoblast",32,0.5,2,2
+"Fabian 5 dpf","osteoblast",32,0.8,3,3
+"Fabian 5 dpf","osteoblast",32,1,4,4
+"Fabian 5 dpf","osteoblast",32,1.5,6,5
+"Fabian 5 dpf","osteoblast",32,2,6,5
+"Fabian 5 dpf","osteoblast",33,0.1,1,1
+"Fabian 5 dpf","osteoblast",33,0.2,1,1
+"Fabian 5 dpf","osteoblast",33,0.3,2,2
+"Fabian 5 dpf","osteoblast",33,0.5,2,2
+"Fabian 5 dpf","osteoblast",33,0.8,3,3
+"Fabian 5 dpf","osteoblast",33,1,4,4
+"Fabian 5 dpf","osteoblast",33,1.5,5,4
+"Fabian 5 dpf","osteoblast",33,2,7,5
+"Fabian 5 dpf","osteoblast",34,0.1,1,1
+"Fabian 5 dpf","osteoblast",34,0.2,1,1
+"Fabian 5 dpf","osteoblast",34,0.3,2,2
+"Fabian 5 dpf","osteoblast",34,0.5,2,2
+"Fabian 5 dpf","osteoblast",34,0.8,4,4
+"Fabian 5 dpf","osteoblast",34,1,4,4
+"Fabian 5 dpf","osteoblast",34,1.5,6,6
+"Fabian 5 dpf","osteoblast",34,2,8,6
+"Fabian 5 dpf","osteoblast",35,0.1,1,1
+"Fabian 5 dpf","osteoblast",35,0.2,1,1
+"Fabian 5 dpf","osteoblast",35,0.3,2,2
+"Fabian 5 dpf","osteoblast",35,0.5,2,2
+"Fabian 5 dpf","osteoblast",35,0.8,3,3
+"Fabian 5 dpf","osteoblast",35,1,4,4
+"Fabian 5 dpf","osteoblast",35,1.5,6,4
+"Fabian 5 dpf","osteoblast",35,2,6,5
+"Fabian 5 dpf","osteoblast",36,0.1,1,1
+"Fabian 5 dpf","osteoblast",36,0.2,1,1
+"Fabian 5 dpf","osteoblast",36,0.3,2,2
+"Fabian 5 dpf","osteoblast",36,0.5,2,2
+"Fabian 5 dpf","osteoblast",36,0.8,3,3
+"Fabian 5 dpf","osteoblast",36,1,4,4
+"Fabian 5 dpf","osteoblast",36,1.5,6,4
+"Fabian 5 dpf","osteoblast",36,2,8,6
+"Fabian 5 dpf","osteoblast",37,0.1,1,1
+"Fabian 5 dpf","osteoblast",37,0.2,1,1
+"Fabian 5 dpf","osteoblast",37,0.3,1,1
+"Fabian 5 dpf","osteoblast",37,0.5,2,2
+"Fabian 5 dpf","osteoblast",37,0.8,4,4
+"Fabian 5 dpf","osteoblast",37,1,4,4
+"Fabian 5 dpf","osteoblast",37,1.5,5,4
+"Fabian 5 dpf","osteoblast",37,2,8,7
+"Fabian 5 dpf","osteoblast",38,0.1,1,1
+"Fabian 5 dpf","osteoblast",38,0.2,1,1
+"Fabian 5 dpf","osteoblast",38,0.3,2,2
+"Fabian 5 dpf","osteoblast",38,0.5,2,2
+"Fabian 5 dpf","osteoblast",38,0.8,3,3
+"Fabian 5 dpf","osteoblast",38,1,4,4
+"Fabian 5 dpf","osteoblast",38,1.5,5,4
+"Fabian 5 dpf","osteoblast",38,2,9,7
+"Fabian 5 dpf","osteoblast",39,0.1,1,1
+"Fabian 5 dpf","osteoblast",39,0.2,1,1
+"Fabian 5 dpf","osteoblast",39,0.3,2,2
+"Fabian 5 dpf","osteoblast",39,0.5,2,2
+"Fabian 5 dpf","osteoblast",39,0.8,3,3
+"Fabian 5 dpf","osteoblast",39,1,4,4
+"Fabian 5 dpf","osteoblast",39,1.5,6,5
+"Fabian 5 dpf","osteoblast",39,2,7,5
+"Fabian 5 dpf","osteoblast",40,0.1,1,1
+"Fabian 5 dpf","osteoblast",40,0.2,1,1
+"Fabian 5 dpf","osteoblast",40,0.3,2,2
+"Fabian 5 dpf","osteoblast",40,0.5,2,2
+"Fabian 5 dpf","osteoblast",40,0.8,3,3
+"Fabian 5 dpf","osteoblast",40,1,4,4
+"Fabian 5 dpf","osteoblast",40,1.5,6,6
+"Fabian 5 dpf","osteoblast",40,2,7,5
+"Fabian 5 dpf","osteoblast",41,0.1,1,1
+"Fabian 5 dpf","osteoblast",41,0.2,1,1
+"Fabian 5 dpf","osteoblast",41,0.3,2,2
+"Fabian 5 dpf","osteoblast",41,0.5,2,2
+"Fabian 5 dpf","osteoblast",41,0.8,4,4
+"Fabian 5 dpf","osteoblast",41,1,4,4
+"Fabian 5 dpf","osteoblast",41,1.5,6,6
+"Fabian 5 dpf","osteoblast",41,2,7,6
+"Fabian 5 dpf","osteoblast",42,0.1,1,1
+"Fabian 5 dpf","osteoblast",42,0.2,1,1
+"Fabian 5 dpf","osteoblast",42,0.3,2,2
+"Fabian 5 dpf","osteoblast",42,0.5,2,2
+"Fabian 5 dpf","osteoblast",42,0.8,4,4
+"Fabian 5 dpf","osteoblast",42,1,4,4
+"Fabian 5 dpf","osteoblast",42,1.5,6,5
+"Fabian 5 dpf","osteoblast",42,2,8,7
+"Fabian 5 dpf","osteoblast",43,0.1,1,1
+"Fabian 5 dpf","osteoblast",43,0.2,1,1
+"Fabian 5 dpf","osteoblast",43,0.3,2,2
+"Fabian 5 dpf","osteoblast",43,0.5,2,2
+"Fabian 5 dpf","osteoblast",43,0.8,3,3
+"Fabian 5 dpf","osteoblast",43,1,4,4
+"Fabian 5 dpf","osteoblast",43,1.5,6,5
+"Fabian 5 dpf","osteoblast",43,2,9,6
+"Fabian 5 dpf","osteoblast",44,0.1,1,1
+"Fabian 5 dpf","osteoblast",44,0.2,1,1
+"Fabian 5 dpf","osteoblast",44,0.3,2,2
+"Fabian 5 dpf","osteoblast",44,0.5,2,2
+"Fabian 5 dpf","osteoblast",44,0.8,3,3
+"Fabian 5 dpf","osteoblast",44,1,4,4
+"Fabian 5 dpf","osteoblast",44,1.5,6,5
+"Fabian 5 dpf","osteoblast",44,2,8,6
+"Fabian 5 dpf","osteoblast",45,0.1,1,1
+"Fabian 5 dpf","osteoblast",45,0.2,1,1
+"Fabian 5 dpf","osteoblast",45,0.3,2,2
+"Fabian 5 dpf","osteoblast",45,0.5,2,2
+"Fabian 5 dpf","osteoblast",45,0.8,3,3
+"Fabian 5 dpf","osteoblast",45,1,4,4
+"Fabian 5 dpf","osteoblast",45,1.5,5,4
+"Fabian 5 dpf","osteoblast",45,2,7,6
+"Fabian 5 dpf","osteoblast",46,0.1,1,1
+"Fabian 5 dpf","osteoblast",46,0.2,1,1
+"Fabian 5 dpf","osteoblast",46,0.3,1,1
+"Fabian 5 dpf","osteoblast",46,0.5,2,2
+"Fabian 5 dpf","osteoblast",46,0.8,4,4
+"Fabian 5 dpf","osteoblast",46,1,4,4
+"Fabian 5 dpf","osteoblast",46,1.5,6,5
+"Fabian 5 dpf","osteoblast",46,2,8,8
+"Fabian 5 dpf","osteoblast",47,0.1,1,1
+"Fabian 5 dpf","osteoblast",47,0.2,1,1
+"Fabian 5 dpf","osteoblast",47,0.3,2,2
+"Fabian 5 dpf","osteoblast",47,0.5,2,2
+"Fabian 5 dpf","osteoblast",47,0.8,3,3
+"Fabian 5 dpf","osteoblast",47,1,4,4
+"Fabian 5 dpf","osteoblast",47,1.5,6,5
+"Fabian 5 dpf","osteoblast",47,2,7,5
+"Fabian 5 dpf","osteoblast",48,0.1,1,1
+"Fabian 5 dpf","osteoblast",48,0.2,1,1
+"Fabian 5 dpf","osteoblast",48,0.3,2,2
+"Fabian 5 dpf","osteoblast",48,0.5,2,2
+"Fabian 5 dpf","osteoblast",48,0.8,4,4
+"Fabian 5 dpf","osteoblast",48,1,4,4
+"Fabian 5 dpf","osteoblast",48,1.5,6,6
+"Fabian 5 dpf","osteoblast",48,2,7,6
+"Fabian 5 dpf","osteoblast",49,0.1,1,1
+"Fabian 5 dpf","osteoblast",49,0.2,1,1
+"Fabian 5 dpf","osteoblast",49,0.3,1,1
+"Fabian 5 dpf","osteoblast",49,0.5,2,2
+"Fabian 5 dpf","osteoblast",49,0.8,4,4
+"Fabian 5 dpf","osteoblast",49,1,4,4
+"Fabian 5 dpf","osteoblast",49,1.5,5,4
+"Fabian 5 dpf","osteoblast",49,2,8,6
+"Fabian 5 dpf","osteoblast",50,0.1,1,1
+"Fabian 5 dpf","osteoblast",50,0.2,1,1
+"Fabian 5 dpf","osteoblast",50,0.3,1,1
+"Fabian 5 dpf","osteoblast",50,0.5,2,2
+"Fabian 5 dpf","osteoblast",50,0.8,3,3
+"Fabian 5 dpf","osteoblast",50,1,4,4
+"Fabian 5 dpf","osteoblast",50,1.5,6,4
+"Fabian 5 dpf","osteoblast",50,2,6,5

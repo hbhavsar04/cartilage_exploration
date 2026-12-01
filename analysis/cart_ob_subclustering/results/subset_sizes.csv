@@ -1,0 +1,7 @@
+"id","n_cells","median_umi","dataset","group"
+"zs72_cart",1869,352,"zscape 72 hpf","cartilage"
+"zs72_jaw",1379,340,"zscape 72 hpf","cartilage (jaw only)"
+"zs72_ob",187,361,"zscape 72 hpf","osteoblast"
+"fab5_cart",951,3243,"Fabian 5 dpf","cartilage"
+"fab5_ob",242,2926.5,"Fabian 5 dpf","osteoblast"
+"fab3_cart",865,3666,"Fabian 3 dpf","cartilage"

@@ -1,0 +1,209 @@
+"category","gene","id","pct_cells","feature","best_cluster","best_auc","pct_in_best","padj"
+"dorsal hyoid / HM","jag1b","zs72_cart",3.9,"jag1b","6",0.619,26.2,8.3e-45
+"dorsal hyoid / HM","hey1","zs72_cart",2,"hey1","2",0.516,4.5,0.0013
+"dorsal hyoid / HM","pou3f3a","zs72_cart",0.3,"pou3f3a","7",0.503,0.7,0.47
+"dorsal hyoid / HM","emx2","zs72_cart",0.1,"emx2","8",0.504,0.9,0.063
+"dorsal hyoid / HM","nr2f2","zs72_cart",2.2,"nr2f2","6",0.533,8.3,9.1e-07
+"ventral","hand2","zs72_cart",0.6,"hand2","3",0.515,3.2,1.7e-08
+"ventral","dlx5a","zs72_cart",0.5,"dlx5a","5",0.505,1.5,0.11
+"ventral","dlx6a","zs72_cart",0.2,"dlx6a","5",0.507,1.5,0.00017
+"ventral","msx1b","zs72_cart",0.7,"msx1b","6",0.522,4.8,1.6e-08
+"joint / interzone","nkx3-2","zs72_cart",0.6,"nkx3-2","9",0.512,2.9,0.062
+"joint / interzone","gdf5","zs72_cart",0.4,"gdf5","4",0.503,1,0.27
+"joint / interzone","barx1","zs72_cart",0.2,"barx1","1",0.502,0.6,0.22
+"joint / interzone","trps1","zs72_cart",27.8,"trps1","2",0.643,47.2,8.9e-25
+"perichondrium","col1a1a","zs72_cart",16.3,"col1a1a","6",0.661,48.3,8.4e-23
+"perichondrium","col1a2","zs72_cart",20.3,"col1a2","6",0.668,54.5,4.9e-21
+"perichondrium","sp7","zs72_cart",0.2,"sp7","9",0.507,1.5,0.079
+"perichondrium","col12a1a","zs72_cart",16,"col12a1a","7",0.659,44,5.6e-21
+"maturation / hypertr.","ihha","zs72_cart",1.2,"ihha","9",0.646,29.4,1.3e-100
+"maturation / hypertr.","col10a1a","zs72_cart",0.9,"col10a1a","9",0.595,19.1,6e-61
+"maturation / hypertr.","pthlha","zs72_cart",0.1,"pthlha","6",0.503,0.7,0.0014
+"maturation / hypertr.","pth1r","zs72_cart",13.2,"pth1r","5",0.565,25.2,1.3e-06
+"cartilage core","col2a1a","zs72_cart",74.7,"col2a1a","5",0.945,100,6e-97
+"cartilage core","sox9a","zs72_cart",9.5,"sox9a","5",0.543,17.5,0.00026
+"cartilage core","matn1","zs72_cart",48,"matn1","5",0.953,100,1.4e-114
+"cartilage core","col9a1a","zs72_cart",48.3,"col9a1a","5",0.814,91.7,1.1e-55
+"cartilage core","ucmab","zs72_cart",11.2,"ucmab","5",0.632,35,5.2e-29
+"cartilage core","acanb","zs72_cart",8.3,"acanb","3",0.558,17.7,7.2e-10
+"cartilage core","col11a2","zs72_cart",66,"col11a2","5",0.92,100,8.5e-89
+"osteoblast","runx2b","zs72_cart",3.5,"runx2b","5",0.529,8.7,0.00011
+"osteoblast","spp1","zs72_cart",0.1,"spp1","6",0.503,0.7,0.0014
+"osteoblast","entpd5a","zs72_cart",0.1,"entpd5a","3",0.502,0.4,0.032
+"proliferation","mki67","zs72_cart",3.3,"mki67","3",0.581,17,2.2e-42
+"proliferation","pcna","zs72_cart",1.3,"pcna","6",0.511,3.4,0.045
+"proliferation","top2a","zs72_cart",2.6,"top2a","3",0.553,11.6,7e-24
+"proliferation","ccnb1","zs72_cart",0.2,"ccnb1","3",0.505,1.1,0.0019
+"dorsal hyoid / HM","jag1b","zs72_jaw",0.7,"jag1b","5",0.506,1.7,0.28
+"dorsal hyoid / HM","hey1","zs72_jaw",2.5,"hey1","1",0.517,5,0.0021
+"dorsal hyoid / HM","pou3f3a","zs72_jaw",0.2,"pou3f3a","4",0.505,1,0.041
+"dorsal hyoid / HM","emx2","zs72_jaw",0.1,"emx2","6",0.504,0.9,0.38
+"dorsal hyoid / HM","nr2f2","zs72_jaw",0.7,"nr2f2","3",0.511,2.5,0.0021
+"ventral","hand2","zs72_jaw",0.9,"hand2","2",0.515,3.2,8.1e-06
+"ventral","dlx5a","zs72_jaw",0.7,"dlx5a","3",0.507,2,0.059
+"ventral","dlx6a","zs72_jaw",0.3,"dlx6a","3",0.507,1.5,0.0023
+"ventral","msx1b","zs72_jaw",0.4,"msx1b","2",0.504,1.1,0.049
+"joint / interzone","nkx3-2","zs72_jaw",0.9,"nkx3-2","7",0.509,2.6,0.23
+"joint / interzone","gdf5","zs72_jaw",0.3,"gdf5","1",0.502,0.6,0.36
+"joint / interzone","barx1","zs72_jaw",0.3,"barx1","3",0.504,1,0.094
+"joint / interzone","trps1","zs72_jaw",35,"trps1","1",0.602,46.3,3.1e-10
+"perichondrium","col1a1a","zs72_jaw",9.4,"col1a1a","7",0.581,25,1.4e-05
+"perichondrium","col1a2","zs72_jaw",10.5,"col1a2","7",0.559,22.4,0.0052
+"perichondrium","sp7","zs72_jaw",0.2,"sp7","7",0.506,1.3,0.1
+"perichondrium","col12a1a","zs72_jaw",13.4,"col12a1a","7",0.552,23.7,0.037
+"maturation / hypertr.","ihha","zs72_jaw",1.7,"ihha","7",0.63,26.3,3.8e-65
+"maturation / hypertr.","col10a1a","zs72_jaw",1.2,"col10a1a","7",0.584,17.1,2.1e-39
+"maturation / hypertr.","pth1r","zs72_jaw",16.2,"pth1r","4",0.57,27.3,5.9e-06
+"cartilage core","col2a1a","zs72_jaw",97.1,"col2a1a","3",0.918,100,3.2e-79
+"cartilage core","sox9a","zs72_jaw",12.3,"sox9a","4",0.519,15.5,0.38
+"cartilage core","matn1","zs72_jaw",65,"matn1","3",0.931,99.5,1.2e-87
+"cartilage core","col9a1a","zs72_jaw",64.8,"col9a1a","3",0.742,91.1,2.4e-28
+"cartilage core","ucmab","zs72_jaw",14.9,"ucmab","4",0.596,30.9,5.2e-11
+"cartilage core","acanb","zs72_jaw",11.2,"acanb","2",0.54,17.1,0.00038
+"cartilage core","col11a2","zs72_jaw",88.7,"col11a2","3",0.876,100,1.4e-64
+"osteoblast","runx2b","zs72_jaw",4.8,"runx2b","3",0.532,10.4,0.00035
+"osteoblast","entpd5a","zs72_jaw",0.1,"entpd5a","2",0.502,0.4,0.079
+"proliferation","mki67","zs72_jaw",3.9,"mki67","2",0.581,16.8,7.8e-35
+"proliferation","pcna","zs72_jaw",1.2,"pcna","2",0.51,2.9,0.015
+"proliferation","top2a","zs72_jaw",2.6,"top2a","2",0.555,11.4,1.7e-24
+"proliferation","ccnb1","zs72_jaw",0.3,"ccnb1","2",0.505,1.1,0.015
+"dorsal hyoid / HM","jag1b","zs72_ob",0.5,"jag1b","2",0.507,1.5,0.32
+"dorsal hyoid / HM","hey1","zs72_ob",0.5,"hey1","1",0.505,1.1,0.36
+"dorsal hyoid / HM","pou3f3b","zs72_ob",0.5,"pou3f3b","3",0.52,4,0.11
+"dorsal hyoid / HM","emx2","zs72_ob",1.1,"emx2","1",0.511,2.1,0.36
+"dorsal hyoid / HM","nr2f2","zs72_ob",2.7,"nr2f2","1",0.516,4.3,0.36
+"ventral","hand2","zs72_ob",0.5,"hand2","3",0.52,4,0.11
+"ventral","dlx5a","zs72_ob",0.5,"dlx5a","1",0.505,1.1,0.36
+"joint / interzone","gdf5","zs72_ob",0.5,"gdf5","1",0.505,1.1,0.36
+"joint / interzone","barx1","zs72_ob",1.1,"barx1","3",0.517,4,0.64
+"joint / interzone","trps1","zs72_ob",31.6,"trps1","3",0.619,52,0.15
+"perichondrium","col1a1a","zs72_ob",86.1,"col1a1a","2",0.769,94.1,1.4e-08
+"perichondrium","col1a2","zs72_ob",90.9,"col1a2","2",0.73,94.1,1.7e-06
+"perichondrium","sp7","zs72_ob",13.9,"sp7","1",0.552,19.1,0.13
+"perichondrium","col12a1a","zs72_ob",20.9,"col12a1a","1",0.59,28.7,0.016
+"maturation / hypertr.","ihha","zs72_ob",2.7,"ihha","3",0.553,12,0.064
+"maturation / hypertr.","col10a1a","zs72_ob",93.6,"col10a1a","2",0.828,98.5,2.5e-12
+"maturation / hypertr.","pthlha","zs72_ob",0.5,"pthlha","2",0.507,1.5,0.32
+"maturation / hypertr.","pth1r","zs72_ob",46,"pth1r","1",0.582,53.2,0.13
+"cartilage core","col2a1a","zs72_ob",9.1,"col2a1a","1",0.547,13.8,0.1
+"cartilage core","matn1","zs72_ob",0.5,"matn1","1",0.505,1.1,0.36
+"cartilage core","col9a1a","zs72_ob",0.5,"col9a1a","2",0.507,1.5,0.32
+"cartilage core","col11a2","zs72_ob",74.3,"col11a2","2",0.672,88.2,6e-04
+"osteoblast","runx2b","zs72_ob",15,"runx2b","3",0.532,20,0.76
+"osteoblast","ifitm5","zs72_ob",15.5,"ifitm5","1",0.529,18.1,0.36
+"osteoblast","spp1","zs72_ob",19.8,"spp1","2",0.599,32.4,0.0072
+"osteoblast","entpd5a","zs72_ob",16,"entpd5a","3",0.538,24,0.76
+"proliferation","mki67","zs72_ob",1.1,"mki67","1",0.511,2.1,0.36
+"proliferation","pcna","zs72_ob",0.5,"pcna","2",0.507,1.5,0.32
+"proliferation","top2a","zs72_ob",1.1,"top2a","2",0.515,2.9,0.2
+"dorsal hyoid / HM","jag1b","fab5_cart",1.2,"jag1b","1",0.511,2.9,0.026
+"dorsal hyoid / HM","hey1","fab5_cart",8.5,"hey1","2",0.592,24.2,5.5e-13
+"dorsal hyoid / HM","pou3f3a","fab5_cart",4,"pou3f3a","5",0.537,10.2,0.00034
+"dorsal hyoid / HM","pou3f3b","fab5_cart",6.3,"pou3f3b","5",0.546,14.2,0.00031
+"dorsal hyoid / HM","emx2","fab5_cart",10.6,"emx2","1",0.589,24.4,6.4e-12
+"dorsal hyoid / HM","nr2f2","fab5_cart",3.7,"nr2f2","1",0.529,8.3,0.00037
+"ventral","hand2","fab5_cart",15.4,"hand2","4",0.628,38.6,4.5e-12
+"ventral","dlx5a","fab5_cart",25,"dlx5a","1",0.62,43.4,5e-11
+"ventral","dlx6a","fab5_cart",3,"dlx6a","6",0.526,7.6,0.0077
+"ventral","msx1b","fab5_cart",5.9,"msx1b","6",0.515,8.4,0.37
+"joint / interzone","nkx3.2","fab5_cart",10.3,"nkx3.2","6",0.583,24.4,1.5e-07
+"joint / interzone","gdf5","fab5_cart",0.6,"gdf5","5",0.505,1.6,0.26
+"joint / interzone","barx1","fab5_cart",12.2,"barx1","3",0.559,21.3,0.00024
+"joint / interzone","prg4a","fab5_cart",0.1,"prg4a","2",0.503,0.7,0.044
+"joint / interzone","prg4b","fab5_cart",4.3,"prg4b","5",0.566,15.7,5.1e-11
+"joint / interzone","trps1","fab5_cart",12,"trps1","4",0.529,17.3,0.12
+"perichondrium","col1a1a","fab5_cart",23.4,"col1a1a","5",0.623,42.5,9.1e-09
+"perichondrium","col1a2","fab5_cart",31.3,"col1a2","5",0.695,61.4,6.8e-17
+"perichondrium","sp7","fab5_cart",0.4,"sp7","6",0.507,1.7,0.057
+"perichondrium","col12a1a","fab5_cart",14.6,"col12a1a","1",0.579,26.3,1.2e-07
+"maturation / hypertr.","col10a1a","fab5_cart",4.4,"col10a1a","7",0.524,8.6,0.27
+"maturation / hypertr.","pthlha","fab5_cart",7.8,"pthlha","3",0.572,19.3,1.7e-08
+"maturation / hypertr.","pth1ra","fab5_cart",0.2,"pth1ra","4",0.503,0.8,0.21
+"cartilage core","col2a1a","fab5_cart",90,"col2a1a","2",0.895,100,8.1e-53
+"cartilage core","sox9a","fab5_cart",6.4,"sox9a","2",0.526,11.1,0.032
+"cartilage core","matn1","fab5_cart",74.4,"matn1","6",0.872,100,1.4e-38
+"cartilage core","col9a1a","fab5_cart",78.2,"col9a1a","2",0.911,100,1.4e-57
+"cartilage core","ucmab","fab5_cart",93.7,"ucmab","6",0.699,100,1.4e-11
+"cartilage core","acanb","fab5_cart",9.5,"acanb","6",0.542,16.8,0.012
+"cartilage core","col11a2","fab5_cart",82.2,"col11a2","2",0.865,100,9.7e-46
+"osteoblast","ifitm5","fab5_cart",1.4,"ifitm5","7",0.508,2.9,0.6
+"osteoblast","spp1","fab5_cart",1.3,"spp1","5",0.506,2.4,0.39
+"osteoblast","entpd5a","fab5_cart",2.3,"entpd5a","2",0.541,9.2,6.1e-09
+"proliferation","mki67","fab5_cart",1.7,"mki67","6",0.505,2.5,0.61
+"proliferation","pcna","fab5_cart",11.1,"pcna","6",0.582,25.2,5.6e-07
+"proliferation","top2a","fab5_cart",0.1,"top2a","6",0.504,0.8,0.022
+"proliferation","ccnb1","fab5_cart",0.1,"ccnb1","6",0.504,0.8,0.022
+"dorsal hyoid / HM","jag1b","fab5_ob",2.5,"jag1b","3",0.519,5.4,0.26
+"dorsal hyoid / HM","hey1","fab5_ob",22.3,"hey1","3",0.556,30.4,0.24
+"dorsal hyoid / HM","pou3f3a","fab5_ob",1.7,"pou3f3a","2",0.521,4.8,0.098
+"dorsal hyoid / HM","pou3f3b","fab5_ob",5,"pou3f3b","3",0.514,7.1,0.58
+"dorsal hyoid / HM","emx2","fab5_ob",13.2,"emx2","1",0.565,22.1,0.051
+"dorsal hyoid / HM","nr2f2","fab5_ob",7.4,"nr2f2","4",0.512,9.1,0.7
+"ventral","hand2","fab5_ob",9.9,"hand2","3",0.622,28.6,1.1e-06
+"ventral","dlx5a","fab5_ob",40.5,"dlx5a","1",0.534,45.6,0.59
+"ventral","dlx6a","fab5_ob",2.9,"dlx6a","3",0.516,5.4,0.36
+"ventral","msx1b","fab5_ob",14.9,"msx1b","3",0.534,19.6,0.36
+"joint / interzone","nkx3.2","fab5_ob",4.1,"nkx3.2","1",0.522,7.4,0.34
+"joint / interzone","barx1","fab5_ob",19.4,"barx1","3",0.577,30.4,0.045
+"joint / interzone","trps1","fab5_ob",2.9,"trps1","3",0.516,5.4,0.36
+"perichondrium","col1a1a","fab5_ob",89.7,"col1a1a","4",0.672,90.9,0.0034
+"perichondrium","col1a2","fab5_ob",93.4,"col1a2","2",0.603,98.4,0.074
+"perichondrium","sp7","fab5_ob",20.7,"sp7","1",0.551,27.9,0.3
+"perichondrium","col12a1a","fab5_ob",19.8,"col12a1a","1",0.643,39.7,8.6e-06
+"maturation / hypertr.","ihha","fab5_ob",7,"ihha","1",0.614,23.5,8.1e-09
+"maturation / hypertr.","col10a1a","fab5_ob",95.5,"col10a1a","2",0.775,98.4,1.4e-09
+"maturation / hypertr.","pth1ra","fab5_ob",1.7,"pth1ra","3",0.512,3.6,0.36
+"cartilage core","col2a1a","fab5_ob",15.7,"col2a1a","3",0.641,37.5,4.1e-06
+"cartilage core","sox9a","fab5_ob",2.9,"sox9a","3",0.504,3.6,0.8
+"cartilage core","matn1","fab5_ob",10.3,"matn1","1",0.529,14.7,0.45
+"cartilage core","col9a1a","fab5_ob",12,"col9a1a","3",0.641,33.9,2.4e-07
+"cartilage core","ucmab","fab5_ob",3.7,"ucmab","1",0.515,5.9,0.51
+"cartilage core","col11a2","fab5_ob",76.9,"col11a2","4",0.636,72.7,0.036
+"osteoblast","runx2b","fab5_ob",0.8,"runx2b","2",0.516,3.2,0.074
+"osteoblast","ifitm5","fab5_ob",93.4,"ifitm5","1",0.649,98.5,0.0027
+"osteoblast","spp1","fab5_ob",68.2,"spp1","2",0.801,93.7,1.9e-11
+"osteoblast","entpd5a","fab5_ob",47.1,"entpd5a","3",0.681,71.4,5.6e-05
+"proliferation","mki67","fab5_ob",0.8,"mki67","1",0.515,2.9,0.13
+"proliferation","pcna","fab5_ob",20.7,"pcna","3",0.549,26.8,0.26
+"proliferation","top2a","fab5_ob",0.4,"top2a","1",0.507,1.5,0.34
+"proliferation","ccnb1","fab5_ob",1.2,"ccnb1","2",0.513,3.2,0.31
+"dorsal hyoid / HM","jag1b","fab3_cart",1.3,"jag1b","6",0.51,3.1,0.38
+"dorsal hyoid / HM","hey1","fab3_cart",60.7,"hey1","1",0.718,84.9,2.8e-20
+"dorsal hyoid / HM","pou3f3a","fab3_cart",4.9,"pou3f3a","5",0.535,10.7,0.0044
+"dorsal hyoid / HM","pou3f3b","fab3_cart",8.9,"pou3f3b","5",0.608,27,3.4e-13
+"dorsal hyoid / HM","emx2","fab3_cart",5,"emx2","2",0.522,8.7,0.087
+"dorsal hyoid / HM","nr2f2","fab3_cart",1.6,"nr2f2","3",0.515,4.1,0.031
+"ventral","hand2","fab3_cart",20.2,"hand2","1",0.643,42.5,1.1e-16
+"ventral","dlx5a","fab3_cart",22,"dlx5a","7",0.579,34.7,0.11
+"ventral","dlx6a","fab3_cart",3,"dlx6a","7",0.517,6.1,0.56
+"ventral","msx1b","fab3_cart",4.2,"msx1b","5",0.514,6.6,0.27
+"joint / interzone","nkx3.2","fab3_cart",37.1,"nkx3.2","5",0.596,47.5,0.00068
+"joint / interzone","gdf5","fab3_cart",1.2,"gdf5","3",0.509,2.7,0.15
+"joint / interzone","barx1","fab3_cart",17.9,"barx1","7",0.551,26.5,0.42
+"joint / interzone","prg4a","fab3_cart",0.1,"prg4a","4",0.503,0.7,0.076
+"joint / interzone","prg4b","fab3_cart",0.3,"prg4b","5",0.508,1.6,0.029
+"joint / interzone","trps1","fab3_cart",5.9,"trps1","4",0.531,11,0.015
+"perichondrium","col1a1a","fab3_cart",26.1,"col1a1a","6",0.565,32.3,0.12
+"perichondrium","col1a2","fab3_cart",31.6,"col1a2","4",0.573,39.7,0.004
+"perichondrium","sp7","fab3_cart",0.1,"sp7","6",0.508,1.5,0.0046
+"perichondrium","col12a1a","fab3_cart",20.5,"col12a1a","4",0.574,30.8,0.00038
+"maturation / hypertr.","ihha","fab3_cart",0.1,"ihha","2",0.503,0.7,0.088
+"maturation / hypertr.","col10a1a","fab3_cart",1.7,"col10a1a","3",0.51,3.4,0.23
+"maturation / hypertr.","pthlha","fab3_cart",2.5,"pthlha","5",0.528,7.4,0.0011
+"maturation / hypertr.","pth1ra","fab3_cart",0.6,"pth1ra","3",0.505,1.4,0.38
+"cartilage core","col2a1a","fab3_cart",98.6,"col2a1a","6",0.876,100,2.3e-22
+"cartilage core","sox9a","fab3_cart",3.5,"sox9a","7",0.525,8.2,0.42
+"cartilage core","matn1","fab3_cart",86.2,"matn1","2",0.876,100,4e-46
+"cartilage core","col9a1a","fab3_cart",96.9,"col9a1a","2",0.88,100,1.2e-46
+"cartilage core","ucmab","fab3_cart",79.2,"ucmab","3",0.79,99.3,6e-28
+"cartilage core","acanb","fab3_cart",8,"acanb","3",0.561,18.2,3.6e-06
+"cartilage core","col11a2","fab3_cart",91.9,"col11a2","3",0.827,100,7.2e-35
+"osteoblast","runx2b","fab3_cart",0.1,"runx2b","2",0.503,0.7,0.088
+"osteoblast","ifitm5","fab3_cart",0.3,"ifitm5","3",0.506,1.4,0.065
+"osteoblast","spp1","fab3_cart",0.1,"spp1","5",0.504,0.8,0.035
+"osteoblast","entpd5a","fab3_cart",1.4,"entpd5a","2",0.516,4,0.017
+"osteoblast","bglap","fab3_cart",0.1,"bglap","4",0.503,0.7,0.076
+"proliferation","mki67","fab3_cart",0.5,"mki67","4",0.505,1.4,0.19
+"proliferation","pcna","fab3_cart",12.9,"pcna","7",0.529,18.4,0.61
+"proliferation","top2a","fab3_cart",0.8,"top2a","6",0.512,3.1,0.15
+"proliferation","ccnb1","fab3_cart",0.8,"ccnb1","4",0.512,2.7,0.015

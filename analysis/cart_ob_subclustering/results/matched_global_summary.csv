@@ -1,0 +1,13 @@
+"dataset","metric","cartilage","osteoblast","cartilage (jaw only)","p_cart_vs_ob"
+"Fabian 5 dpf","dispersion","15.4 [15.2-15.5]","15.1 [15-15.1]",NA,8.6e-15
+"Fabian 5 dpf","median_umi","3e+03 [2.93e+03-3.1e+03]","2.92e+03 [2.89e+03-2.93e+03]",NA,6.1e-05
+"Fabian 5 dpf","n_bio_var_genes","2.56e+03 [2.44e+03-2.73e+03]","2.59e+03 [2.45e+03-2.69e+03]",NA,0.9
+"Fabian 5 dpf","n_module_genes","86 [74-99]","122 [114-129]",NA,2.7e-15
+"Fabian 5 dpf","n_signal_pcs","8 [7-8]","8 [8-8]",NA,0.00027
+"Fabian 5 dpf","stability_ari_res1","0.698 [0.645-0.756]","0.702 [0.674-0.75]",NA,0.38
+"zscape 72 hpf","dispersion","11.7 [11.6-11.8]","11.2 [11.2-11.2]","11.2 [11.1-11.2]",7.1e-18
+"zscape 72 hpf","median_umi","365 [360-371]","362 [360-366]","361 [353-366]",0.14
+"zscape 72 hpf","n_bio_var_genes","1.58e+03 [1.4e+03-1.82e+03]","1.35e+03 [1.24e+03-1.58e+03]","1.41e+03 [1.22e+03-1.64e+03]",0.0011
+"zscape 72 hpf","n_module_genes","132 [118-155]","10 [8-11]","24 [20-29]",6.3e-18
+"zscape 72 hpf","n_signal_pcs","5 [5-5]","5 [4-5]","4 [4-5]",0.017
+"zscape 72 hpf","stability_ari_res1","0.901 [0.851-0.924]","0.707 [0.669-0.756]","0.709 [0.625-0.77]",3.8e-16
